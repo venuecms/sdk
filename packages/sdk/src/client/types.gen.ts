@@ -85,6 +85,12 @@ export type AddLocaleToProfileInput = {
     locale: string;
 };
 
+export type AddMailingListImageResponse = {
+    uploadUrl: (string) | null;
+    url: string;
+    mailingList: MailingList;
+};
+
 export type AddMediaItemToCollectionInput = {
     mediaItemId: string;
 };
@@ -131,6 +137,10 @@ export type AddRoleToUserInput = {
 
 export type AddSiteImageResponse = {
     [key: string]: unknown;
+};
+
+export type AddSiteLocaleInput = {
+    locale: string;
 };
 
 export type AddUserToEventInput = {
@@ -225,6 +235,8 @@ export type BatchPagination = {
     totalPages: number;
 };
 
+export type BatchSendOutcome = BatchSendResult | QueuedBatchResult;
+
 export type BatchSendResult = {
     batchId: string;
     status: 'COMPLETED';
@@ -254,7 +266,10 @@ export type CreateDraftBatchInput = {
     name?: string;
     templateKey?: string;
     subject?: string;
-    recipients: Array<Recipient>;
+    localizedContent?: Array<EmailBatchContent>;
+    pageId?: string;
+    recipients?: Array<Recipient>;
+    audience?: EmailAudience;
 };
 
 export type CreateEventInput = {
@@ -274,6 +289,13 @@ export type CreateLocationInput = {
     [key: string]: unknown;
 };
 
+export type CreateMailingListInput = {
+    name: string;
+    description?: (string) | null;
+    color?: (string) | null;
+    filter: MailingListFilter;
+};
+
 export type CreateMediaCollectionInput = {
     name: string;
     description?: string;
@@ -286,10 +308,10 @@ export type entityType = 'event' | 'profile' | 'page' | 'location' | 'product';
 export type CreatePageInput = {
     parentId?: string;
     date?: string;
-    type?: 'CONTENT' | 'NEWS' | 'NEWSLIST' | 'EVENTLIST' | 'PROFILELIST' | 'PRODUCTLIST' | 'LINK';
+    type?: 'CONTENT' | 'NEWS' | 'NEWSLIST' | 'EVENTLIST' | 'PROFILELIST' | 'PRODUCTLIST' | 'EMAIL' | 'LINK';
 };
 
-export type type = 'CONTENT' | 'NEWS' | 'NEWSLIST' | 'EVENTLIST' | 'PROFILELIST' | 'PRODUCTLIST' | 'LINK';
+export type type = 'CONTENT' | 'NEWS' | 'NEWSLIST' | 'EVENTLIST' | 'PROFILELIST' | 'PRODUCTLIST' | 'EMAIL' | 'LINK';
 
 export type CreateProfileInput = {
     title?: string;
@@ -402,6 +424,41 @@ export type Email = {
     } | null;
 };
 
+export type EmailAudience = {
+    tagIds?: Array<(string)>;
+    roleIds?: Array<(string)>;
+    marketingOptIn?: boolean;
+    createdAfter?: string;
+    createdBefore?: string;
+    mailingListIds?: Array<(string)>;
+    userIds?: Array<(string)>;
+} | null;
+
+export type EmailAudienceCount = {
+    count: number;
+    max: number;
+    maxIds: number;
+};
+
+export type EmailAudienceMember = {
+    id: string;
+    name: (string) | null;
+    email: string;
+};
+
+export type EmailAudiencePeople = {
+    members: Array<EmailAudienceMember>;
+    hasMore: boolean;
+};
+
+export type EmailAudiencePreview = {
+    members: Array<EmailAudienceMember>;
+    total: number;
+    page: number;
+    pageSize: number;
+    totalPages: number;
+};
+
 export type EmailBatch = {
     id: string;
     siteId: string;
@@ -409,24 +466,45 @@ export type EmailBatch = {
     name: (string) | null;
     templateKey: (string) | null;
     subject: (string) | null;
-    status: 'DRAFT' | 'SENDING' | 'COMPLETED';
+    status: 'DRAFT' | 'SENDING' | 'COMPLETED' | 'FAILED';
     totalCount: number;
     sentCount: number;
     failedCount: number;
+    openedCount: number;
+    clickedCount: number;
     sentAt: (string) | null;
     completedAt: (string) | null;
+    scheduledAt?: (string) | null;
+    failureReason?: (string) | null;
+    audience?: EmailAudience;
+    pageId?: (string) | null;
 };
 
-export type status4 = 'DRAFT' | 'SENDING' | 'COMPLETED';
+export type status4 = 'DRAFT' | 'SENDING' | 'COMPLETED' | 'FAILED';
+
+export type EmailBatchContent = {
+    locale: string;
+    title?: (string) | null;
+    content?: (string) | null;
+    contentJSON?: unknown;
+};
 
 export type EmailBatchDetail = EmailBatch & {
     recipients?: Array<Recipient>;
     emails?: Array<BatchEmail>;
+    localizedContent: Array<(EmailBatchContent & {
+    id: string;
+})>;
 };
 
 export type EmailBatchesResponse = {
     batches: Array<EmailBatch>;
     pagination: BatchPagination;
+};
+
+export type EmailBatchPreview = {
+    html: string;
+    subject?: string;
 };
 
 export type EmailConfig = {
@@ -437,6 +515,7 @@ export type EmailConfig = {
     replyToEmail: (string) | null;
     customDomain: (string) | null;
     domainVerified: boolean;
+    signupsEnabled: boolean;
     createdAt: string;
     updatedAt: string;
 } | null;
@@ -445,6 +524,54 @@ export type EmailConfigInput = {
     fromEmail?: (string) | null;
     fromName?: (string) | null;
     replyToEmail?: (string) | null;
+    signupsEnabled?: boolean;
+};
+
+export type EmailMailingListCount = {
+    mailingListId: string;
+    count: (number) | null;
+    reason?: string;
+};
+
+export type EmailMailingListCounts = {
+    counts: Array<EmailMailingListCount>;
+};
+
+export type EmailRecordAudience = {
+    tagIds?: Array<(string)>;
+    roleIds?: Array<(string)>;
+    marketingOptIn?: boolean;
+    createdAfter?: string;
+    createdBefore?: string;
+    mailingListIds?: Array<(string)>;
+    userIds?: Array<(string)>;
+} | null;
+
+export type EmailRecordAudienceResponse = {
+    audience: EmailRecordAudience;
+};
+
+export type EmailRecordTestSendInput = {
+    email: string;
+};
+
+export type EmailSendHistory = {
+    bucket: 'day' | 'month';
+    points: Array<EmailSendHistoryPoint>;
+    totals: {
+        sent: number;
+        opened: number;
+        clicked: number;
+    };
+};
+
+export type bucket = 'day' | 'month';
+
+export type EmailSendHistoryPoint = {
+    date: string;
+    sent: number;
+    opened: number;
+    clicked: number;
 };
 
 export type EmailsResponse = {
@@ -461,6 +588,21 @@ export type EmailStats = {
         days: number;
         since: string;
     };
+};
+
+export type EmailUsage = {
+    used: number;
+    limit: number;
+    remaining: number;
+    periodStart: string;
+    periodEnd: string;
+    packages: {
+        used: number;
+        limit: number;
+        remaining: number;
+        periodStart: string;
+        periodEnd: string;
+    } | null;
 };
 
 export type EntityMediaCount = {
@@ -606,6 +748,28 @@ export type ImageDescriptionInput = {
     imageUrl: string;
 };
 
+export type ImportUsersInput = {
+    entries: Array<{
+        email: string;
+        name?: string;
+    }>;
+    tagIds?: Array<(string)>;
+    roleIds?: Array<(string)>;
+    marketingEmailOptIn?: boolean;
+};
+
+export type ImportUsersResult = {
+    created: Array<{
+        id: string;
+        email: string;
+    }>;
+    skipped: Array<{
+        email: string;
+        reason: 'exists' | 'duplicate';
+    }>;
+    incomplete?: boolean;
+};
+
 export type LinkPreview = {
     url: string;
     meta?: {
@@ -702,6 +866,57 @@ export type LocationTagsResponse = {
     records: Array<{
         [key: string]: unknown;
     }>;
+};
+
+export type MailingList = {
+    id: string;
+    name: string;
+    description: (string) | null;
+    color: (string) | null;
+    image: MailingListImage;
+    filter: MailingListFilter;
+    createdAt: string;
+    updatedAt: string;
+};
+
+export type MailingListFilter = {
+    tagIds?: Array<(string)>;
+    roleIds?: Array<(string)>;
+    marketingOptIn?: boolean;
+    createdAfter?: string;
+    createdBefore?: string;
+};
+
+export type MailingListImage = {
+    id: string;
+    url: (string) | null;
+    mimeType: (string) | null;
+    altText: (string) | null;
+    width: (number) | null;
+    height: (number) | null;
+    metadata?: unknown;
+} | null;
+
+export type MailingListMediaItemUpload = {
+    fileName: string;
+    mimeType: string;
+    size: number;
+    contentHash?: string;
+    metadata?: {
+        width: number;
+        height: number;
+    };
+    isMainImage?: boolean;
+};
+
+export type MailingListsResponse = {
+    mailingLists: Array<MailingList>;
+    pagination: {
+        page: number;
+        limit: number;
+        total: number;
+        totalPages: number;
+    };
 };
 
 export type MediaCollection = {
@@ -899,7 +1114,7 @@ export type Page = {
     featured: boolean;
     featuredExpiration?: (string | unknown);
     date?: (string | unknown);
-    type: 'CONTENT' | 'NEWS' | 'NEWSLIST' | 'EVENTLIST' | 'PROFILELIST' | 'PRODUCTLIST' | 'LINK';
+    type: 'CONTENT' | 'NEWS' | 'NEWSLIST' | 'EVENTLIST' | 'PROFILELIST' | 'PRODUCTLIST' | 'EMAIL' | 'LINK';
     linkUrl?: (string) | null;
     openInNewTab: boolean;
     parentId?: (string) | null;
@@ -922,7 +1137,7 @@ export type Page = {
         featured: boolean;
         featuredExpiration?: (string) | null;
         date?: (string) | null;
-        type: 'CONTENT' | 'NEWS' | 'NEWSLIST' | 'EVENTLIST' | 'PROFILELIST' | 'PRODUCTLIST' | 'LINK';
+        type: 'CONTENT' | 'NEWS' | 'NEWSLIST' | 'EVENTLIST' | 'PROFILELIST' | 'PRODUCTLIST' | 'EMAIL' | 'LINK';
         linkUrl?: (string) | null;
         openInNewTab: boolean;
         imageId?: (string) | null;
@@ -987,7 +1202,7 @@ export type Product = {
     order: number;
     featured: boolean;
     featuredExpiration?: (string | unknown);
-    author?: (string) | null;
+    author: string;
     tags?: Array<Tag>;
     image?: MediaItem;
     localizedContent: Array<LocalizedContent>;
@@ -1102,6 +1317,13 @@ export type ProfileTagsResponse = {
     }>;
 };
 
+export type PublicAuthRefusal = {
+    error: string;
+    reason: 'no_session' | 'not_on_site';
+};
+
+export type reason = 'no_session' | 'not_on_site';
+
 export type PublicLinkPreview = {
     url: string;
     meta?: {
@@ -1117,6 +1339,17 @@ export type PublicLinkPreview = {
     error?: string;
 };
 
+export type PublicSession = {
+    name: (string) | null;
+    roles: Array<{
+        id: string;
+        name: string;
+        access: {
+            [key: string]: (number);
+        };
+    }>;
+};
+
 export type PublishState = {
     publishState?: unknown;
 };
@@ -1125,9 +1358,18 @@ export type PublishStateResponse = {
     publishState: 'DRAFT' | 'REQUEST' | 'PUBLISHED' | 'CANCELLED';
 };
 
+export type QueuedBatchResult = {
+    batchId: string;
+    status: 'QUEUED';
+    totalCount: number;
+};
+
+export type status6 = 'QUEUED';
+
 export type Recipient = {
     email: string;
     subject?: string;
+    locale?: string;
     variables?: {
         [key: string]: unknown;
     };
@@ -1206,6 +1448,10 @@ export type RoleVocabularyResponse = {
         description: (string) | null;
     }>;
     count: number;
+};
+
+export type SaveEmailRecordAudienceInput = {
+    audience: EmailRecordAudience;
 };
 
 export type SearchAllSiteResults = {
@@ -1379,6 +1625,7 @@ export type Tag = {
         id: string;
         siteId: string;
         title: string;
+        internal?: boolean;
         parentTags?: Array<{
             tagId: string;
             parentTagId: string;
@@ -1387,6 +1634,7 @@ export type Tag = {
                 id: string;
                 siteId: string;
                 title: string;
+                internal?: boolean;
             };
         }>;
     };
@@ -1403,6 +1651,7 @@ export type TagItemResponse = {
     id: string;
     title: string;
     siteId: string;
+    internal: boolean;
 });
 };
 
@@ -1410,6 +1659,7 @@ export type TagListItem = {
     id: string;
     siteId: string;
     title: string;
+    internal?: boolean;
     parentTags?: Array<{
         tagId: string;
         parentTagId: string;
@@ -1418,6 +1668,7 @@ export type TagListItem = {
             id: string;
             siteId: string;
             title: string;
+            internal?: boolean;
         };
     }>;
 };
@@ -1497,6 +1748,11 @@ export type UnpublishPageInput = {
     publishState?: 'DRAFT' | 'REQUEST' | 'PUBLISHED' | 'CANCELLED';
 };
 
+export type UnsubscribeResult = {
+    email: string;
+    siteName: (string) | null;
+};
+
 export type UpdateChildTagsInput = {
     childTagIds: Array<(string)>;
 };
@@ -1513,7 +1769,9 @@ export type UpdateDraftBatchInput = {
     name?: string;
     templateKey?: string;
     subject?: string;
+    localizedContent?: Array<EmailBatchContent>;
     recipients?: Array<Recipient>;
+    audience?: EmailAudience;
 };
 
 export type UpdateEventInput = {
@@ -1538,6 +1796,13 @@ export type UpdateLocationInput = {
 
 export type UpdateLocationTagsInput = {
     tags: Array<(string)>;
+};
+
+export type UpdateMailingListInput = {
+    name?: string;
+    description?: (string) | null;
+    color?: (string) | null;
+    filter?: MailingListFilter;
 };
 
 export type UpdateMediaCollectionInput = {
@@ -1626,7 +1891,8 @@ export type UpdateSiteInput = {
 };
 
 export type UpdateTagInput = {
-    title: string;
+    title?: string;
+    internal?: boolean;
 };
 
 export type UpdateTicketInput = {
@@ -1672,6 +1938,18 @@ export type UpdateVariantInput = {
 
 export type UpdateWebsiteInput = {
     [key: string]: unknown;
+};
+
+export type UpdateWebsiteSettingsInput = {
+    template: {
+        id?: string;
+        config?: {
+            [key: string]: unknown;
+        };
+        schema?: {
+            [key: string]: unknown;
+        };
+    };
 };
 
 export type User = {
@@ -1739,6 +2017,41 @@ export type WebsiteTemplatesList = {
     count: number;
 };
 
+export type UnsubscribeFromSiteEmailsData = {
+    body?: {
+        token: string;
+    };
+    path: {
+        siteKey: string;
+    };
+};
+
+export type UnsubscribeFromSiteEmailsResponse = (UnsubscribeResult);
+
+export type UnsubscribeFromSiteEmailsError = (unknown);
+
+export type UnsubscribeOneClickData = {
+    path: {
+        siteKey: string;
+    };
+    query: {
+        token: string;
+    };
+};
+
+export type UnsubscribeOneClickResponse = (UnsubscribeResult);
+
+export type UnsubscribeOneClickError = (unknown);
+
+export type UnsubscribeOneClickPageData = {
+    path: {
+        siteKey: string;
+    };
+    query: {
+        token: string;
+    };
+};
+
 export type PublicSignInData = {
     body?: {
         email: string;
@@ -1801,6 +2114,71 @@ export type PublicSignUpResponse = ({
 
 export type PublicSignUpError = ({
     error: string;
+});
+
+export type PublicGetSessionData = {
+    path: {
+        siteKey: string;
+    };
+};
+
+export type PublicGetSessionResponse = (PublicSession);
+
+export type PublicGetSessionError = (PublicAuthRefusal | unknown | {
+    error: string;
+});
+
+export type PublicRequestOtpData = {
+    body?: {
+        email: string;
+        captchaToken?: string;
+    };
+    path: {
+        siteKey: string;
+    };
+};
+
+export type PublicRequestOtpResponse = ({
+    success: boolean;
+});
+
+export type PublicRequestOtpError = ({
+    error: string;
+} | unknown | {
+    error: string;
+    retryAfter: number;
+});
+
+export type PublicVerifyOtpData = {
+    body?: {
+        email: string;
+        token: string;
+        captchaToken?: string;
+        marketingEmailOptIn?: boolean;
+    };
+    path: {
+        siteKey: string;
+    };
+};
+
+export type PublicVerifyOtpResponse = ({
+    session: {
+        access_token: string;
+        refresh_token: string;
+        expires_in: number;
+        token_type: string;
+    };
+    user: {
+        id: string;
+        email?: string;
+    };
+});
+
+export type PublicVerifyOtpError = ({
+    error: string;
+} | unknown | {
+    error: string;
+    retryAfter: number;
 });
 
 export type GetSiteData = {
@@ -2164,6 +2542,27 @@ export type GetPublicLinkPreviewResponse = (PublicLinkPreview);
 
 export type GetPublicLinkPreviewError = (unknown);
 
+export type PublicMailingListSignupData = {
+    body?: {
+        email: string;
+        tags?: Array<(string)>;
+    };
+    path: {
+        siteKey: string;
+    };
+};
+
+export type PublicMailingListSignupResponse = ({
+    success: boolean;
+});
+
+export type PublicMailingListSignupError = ({
+    error: string;
+} | {
+    error: string;
+    retryAfter: number;
+});
+
 export type GetPlaybackTokenData = {
     path: {
         mediaItemId: string;
@@ -2280,6 +2679,17 @@ export type TranslateProductData = {
 export type TranslateProductResponse = (Translation);
 
 export type TranslateProductError = (unknown);
+
+export type TranslateEmailData = {
+    body?: TranslateInput;
+    path: {
+        siteKey: string;
+    };
+};
+
+export type TranslateEmailResponse = (Translation);
+
+export type TranslateEmailError = (unknown);
 
 export type ListSiteApiKeysData = {
     path: {
@@ -2420,6 +2830,30 @@ export type GetEmailByIdResponse = (Email);
 
 export type GetEmailByIdError = (unknown);
 
+export type GetEmailSendHistoryData = {
+    path: {
+        siteKey: string;
+    };
+    query?: {
+        pageId?: string;
+        range?: 'month' | 'year' | 'all';
+    };
+};
+
+export type GetEmailSendHistoryResponse = (EmailSendHistory);
+
+export type GetEmailSendHistoryError = (unknown);
+
+export type GetEmailUsageData = {
+    path: {
+        siteKey: string;
+    };
+};
+
+export type GetEmailUsageResponse = (EmailUsage);
+
+export type GetEmailUsageError = (unknown);
+
 export type GetEmailBatchesData = {
     path: {
         siteKey: string;
@@ -2428,8 +2862,9 @@ export type GetEmailBatchesData = {
         endDate?: string;
         limit?: string;
         page?: string;
+        pageId?: string;
         startDate?: string;
-        status?: 'DRAFT' | 'SENDING' | 'COMPLETED';
+        status?: 'DRAFT' | 'SENDING' | 'COMPLETED' | 'FAILED';
         templateKey?: string;
     };
 };
@@ -2448,6 +2883,74 @@ export type CreateDraftBatchData = {
 export type CreateDraftBatchResponse = (DraftBatchResult);
 
 export type CreateDraftBatchError = (unknown);
+
+export type GetEmailAudienceCountData = {
+    path: {
+        siteKey: string;
+    };
+    query?: {
+        createdAfter?: string;
+        createdBefore?: string;
+        mailingListIds?: string;
+        marketingOptIn?: boolean;
+        roleIds?: string;
+        tagIds?: string;
+        userIds?: string;
+    };
+};
+
+export type GetEmailAudienceCountResponse = (EmailAudienceCount);
+
+export type GetEmailAudienceCountError = (unknown);
+
+export type GetEmailMailingListCountsData = {
+    path: {
+        siteKey: string;
+    };
+    query: {
+        mailingListIds: string;
+    };
+};
+
+export type GetEmailMailingListCountsResponse = (EmailMailingListCounts);
+
+export type GetEmailMailingListCountsError = (unknown);
+
+export type GetEmailAudiencePreviewData = {
+    path: {
+        siteKey: string;
+    };
+    query?: {
+        createdAfter?: string;
+        createdBefore?: string;
+        mailingListIds?: string;
+        marketingOptIn?: boolean;
+        page?: (number) | null;
+        pageSize?: (number) | null;
+        roleIds?: string;
+        search?: string;
+        tagIds?: string;
+        userIds?: string;
+    };
+};
+
+export type GetEmailAudiencePreviewResponse = (EmailAudiencePreview);
+
+export type GetEmailAudiencePreviewError = (unknown);
+
+export type GetEmailAudiencePeopleData = {
+    path: {
+        siteKey: string;
+    };
+    query?: {
+        ids?: string;
+        search?: string;
+    };
+};
+
+export type GetEmailAudiencePeopleResponse = (EmailAudiencePeople);
+
+export type GetEmailAudiencePeopleError = (unknown);
 
 export type GetEmailBatchData = {
     path: {
@@ -2494,9 +2997,23 @@ export type CreateAndSendBatchData = {
     };
 };
 
-export type CreateAndSendBatchResponse = (BatchSendResult);
+export type CreateAndSendBatchResponse = (BatchSendOutcome);
 
 export type CreateAndSendBatchError = (unknown);
+
+export type PreviewEmailBatchData = {
+    path: {
+        batchId: string;
+        siteKey: string;
+    };
+    query?: {
+        locale?: string;
+    };
+};
+
+export type PreviewEmailBatchResponse = (EmailBatchPreview);
+
+export type PreviewEmailBatchError = (unknown);
 
 export type SendBatchData = {
     path: {
@@ -2508,6 +3025,138 @@ export type SendBatchData = {
 export type SendBatchResponse = (BatchSendResult);
 
 export type SendBatchError = (unknown);
+
+export type GetMailingListsData = {
+    path: {
+        siteKey: string;
+    };
+    query?: {
+        limit?: string;
+        page?: string;
+    };
+};
+
+export type GetMailingListsResponse = (MailingListsResponse);
+
+export type GetMailingListsError = (unknown);
+
+export type CreateMailingListData = {
+    body: CreateMailingListInput;
+    path: {
+        siteKey: string;
+    };
+};
+
+export type CreateMailingListResponse = (MailingList);
+
+export type CreateMailingListError = (unknown);
+
+export type GetMailingListData = {
+    path: {
+        mailingListId: string;
+        siteKey: string;
+    };
+};
+
+export type GetMailingListResponse = (MailingList);
+
+export type GetMailingListError = (unknown);
+
+export type UpdateMailingListData = {
+    body: UpdateMailingListInput;
+    path: {
+        mailingListId: string;
+        siteKey: string;
+    };
+};
+
+export type UpdateMailingListResponse = (MailingList);
+
+export type UpdateMailingListError = (unknown);
+
+export type DeleteMailingListData = {
+    path: {
+        mailingListId: string;
+        siteKey: string;
+    };
+};
+
+export type DeleteMailingListResponse = ({
+    deleted: boolean;
+});
+
+export type DeleteMailingListError = (unknown);
+
+export type ExportMailingListData = {
+    path: {
+        mailingListId: string;
+        siteKey: string;
+    };
+};
+
+export type ExportMailingListResponse = (string);
+
+export type ExportMailingListError = (unknown);
+
+export type AddImageToMailingListData = {
+    body: MailingListMediaItemUpload;
+    path: {
+        mailingListId: string;
+        siteKey: string;
+    };
+};
+
+export type AddImageToMailingListResponse = (AddMailingListImageResponse);
+
+export type AddImageToMailingListError = (unknown);
+
+export type RemoveImageFromMailingListData = {
+    path: {
+        mailingListId: string;
+        siteKey: string;
+    };
+};
+
+export type RemoveImageFromMailingListResponse = ({
+    removed: boolean;
+});
+
+export type RemoveImageFromMailingListError = (unknown);
+
+export type GetEmailRecordAudienceData = {
+    path: {
+        pageId: string;
+        siteKey: string;
+    };
+};
+
+export type GetEmailRecordAudienceResponse = (EmailRecordAudienceResponse);
+
+export type GetEmailRecordAudienceError = (unknown);
+
+export type SaveEmailRecordAudienceData = {
+    body: SaveEmailRecordAudienceInput;
+    path: {
+        pageId: string;
+        siteKey: string;
+    };
+};
+
+export type SaveEmailRecordAudienceResponse = (EmailRecordAudienceResponse);
+
+export type SaveEmailRecordAudienceError = (unknown);
+
+export type SendEmailRecordTestData = {
+    body: EmailRecordTestSendInput;
+    path: {
+        pageId: string;
+        siteKey: string;
+    };
+};
+
+export type SendEmailRecordTestResponse = (BatchSendResult);
+
+export type SendEmailRecordTestError = (unknown);
 
 export type UpdateMediaItemOrderData = {
     body?: UpdateMediaItemOrderInput;
@@ -2879,7 +3528,7 @@ export type ListPagesData = {
         page?: (number) | null;
         publishState?: 'DRAFT' | 'REQUEST' | 'PUBLISHED' | 'CANCELLED';
         query?: string;
-        type?: 'CONTENT' | 'NEWS' | 'NEWSLIST' | 'EVENTLIST' | 'PROFILELIST' | 'PRODUCTLIST' | 'LINK';
+        type?: 'CONTENT' | 'NEWS' | 'NEWSLIST' | 'EVENTLIST' | 'PROFILELIST' | 'PRODUCTLIST' | 'EMAIL' | 'LINK';
     };
 };
 
@@ -2966,6 +3615,20 @@ export type UpdatePageResponse = ((Page & {
 }));
 
 export type UpdatePageError = (unknown);
+
+export type DuplicatePageData = {
+    path: {
+        pageId: string;
+        siteKey: string;
+    };
+};
+
+export type DuplicatePageResponse = ((Page & {
+    id: string;
+    siteId: string;
+}));
+
+export type DuplicatePageError = (unknown);
 
 export type PublishPageData = {
     path: {
@@ -3521,6 +4184,7 @@ export type CreateTagResponse = ((Tag & {
     id: string;
     title: string;
     siteId: string;
+    internal: boolean;
 }));
 
 export type CreateTagError = (unknown);
@@ -4313,6 +4977,19 @@ export type UpdateUserResponse = (User);
 
 export type UpdateUserError = (unknown);
 
+export type DeleteUserData = {
+    path: {
+        siteKey: string;
+        userId: string;
+    };
+};
+
+export type DeleteUserResponse = ({
+    ok: boolean;
+});
+
+export type DeleteUserError = (unknown);
+
 export type ListUsersData = {
     path: {
         siteKey: string;
@@ -4342,6 +5019,17 @@ export type CreateUserData = {
 export type CreateUserResponse = (User);
 
 export type CreateUserError = (unknown);
+
+export type ImportUsersData = {
+    body?: ImportUsersInput;
+    path: {
+        siteKey: string;
+    };
+};
+
+export type ImportUsersResponse = (ImportUsersResult);
+
+export type ImportUsersError = (unknown);
 
 export type ListUserTagsData = {
     path: {
@@ -4611,6 +5299,45 @@ export type ListWebsiteTemplatesData = {
 export type ListWebsiteTemplatesResponse = (WebsiteTemplatesList);
 
 export type ListWebsiteTemplatesError = (unknown);
+
+export type AddLocaleToSiteData = {
+    body?: AddSiteLocaleInput;
+    path: {
+        siteKey: string;
+    };
+};
+
+export type AddLocaleToSiteResponse = ((Site & {
+    id: string;
+}));
+
+export type AddLocaleToSiteError = (unknown);
+
+export type RemoveLocaleFromSiteData = {
+    path: {
+        locale: string;
+        siteKey: string;
+    };
+};
+
+export type RemoveLocaleFromSiteResponse = ((Site & {
+    id: string;
+}));
+
+export type RemoveLocaleFromSiteError = (unknown);
+
+export type UpdateWebsiteSettingsData = {
+    body?: UpdateWebsiteSettingsInput;
+    path: {
+        siteKey: string;
+    };
+};
+
+export type UpdateWebsiteSettingsResponse = ((Site & {
+    id: string;
+}));
+
+export type UpdateWebsiteSettingsError = (unknown);
 
 export type AddImageToSiteData = {
     body?: SiteMediaItemUpload;
@@ -4913,6 +5640,17 @@ export type DeleteEventData = {
 export type DeleteEventResponse = (unknown);
 
 export type DeleteEventError = (unknown);
+
+export type DuplicateEventData = {
+    path: {
+        id: string;
+        siteKey: string;
+    };
+};
+
+export type DuplicateEventResponse = (EventRecord);
+
+export type DuplicateEventError = (unknown);
 
 export type GetEventProfilesData = {
     path: {

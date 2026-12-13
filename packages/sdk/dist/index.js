@@ -1,58 +1,33 @@
-var __defProp = Object.defineProperty;
-var __getOwnPropDesc = Object.getOwnPropertyDescriptor;
-var __getOwnPropNames = Object.getOwnPropertyNames;
-var __hasOwnProp = Object.prototype.hasOwnProperty;
-var __export = (target, all) => {
-  for (var name in all)
-    __defProp(target, name, { get: all[name], enumerable: true });
-};
-var __copyProps = (to, from, except, desc) => {
-  if (from && typeof from === "object" || typeof from === "function") {
-    for (let key of __getOwnPropNames(from))
-      if (!__hasOwnProp.call(to, key) && key !== except)
-        __defProp(to, key, { get: () => from[key], enumerable: !(desc = __getOwnPropDesc(from, key)) || desc.enumerable });
-  }
-  return to;
-};
-var __toCommonJS = (mod) => __copyProps(__defProp({}, "__esModule", { value: true }), mod);
+"use strict";Object.defineProperty(exports, "__esModule", {value: true}); function _nullishCoalesce(lhs, rhsFn) { if (lhs != null) { return lhs; } else { return rhsFn(); } } function _optionalChain(ops) { let lastAccessLHS = undefined; let value = ops[0]; let i = 1; while (i < ops.length) { const op = ops[i]; const fn = ops[i + 1]; i += 2; if ((op === 'optionalAccess' || op === 'optionalCall') && value == null) { return undefined; } if (op === 'access' || op === 'optionalAccess') { lastAccessLHS = value; value = fn(value); } else if (op === 'call' || op === 'optionalCall') { value = fn((...args) => value.call(lastAccessLHS, ...args)); lastAccessLHS = undefined; } } return value; }
 
-// src/index.ts
-var index_exports = {};
-__export(index_exports, {
-  cache: () => cache,
-  getEvent: () => getEvent2,
-  getEventDates: () => getEventDates2,
-  getEvents: () => getEvents2,
-  getLocalizedContent: () => getLocalizedContent,
-  getNews: () => getNews2,
-  getNewsArticle: () => getNewsArticle2,
-  getNewsDates: () => getNewsDates2,
-  getPage: () => getPage2,
-  getPages: () => getPages2,
-  getProduct: () => getProduct2,
-  getProducts: () => getProducts2,
-  getProfile: () => getProfile2,
-  getProfileEvents: () => getProfileEvents2,
-  getProfileProducts: () => getProfileProducts2,
-  getProfiles: () => getProfiles2,
-  getSite: () => getSite2,
-  getSiteKey: () => getSiteKey,
-  getSiteKeyByDomain: () => getSiteKeyByDomain,
-  getTags: () => getTags2,
-  listSiteDomains: () => listSiteDomains2,
-  searchSite: () => searchSite2,
-  setConfig: () => setConfig,
-  withSiteKey: () => withSiteKey
-});
-module.exports = __toCommonJS(index_exports);
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+var _chunkVEEHC4YCjs = require('./chunk-VEEHC4YC.js');
 
 // src/utils/content.ts
 var getLocalizedContent = (localizedContent, locale) => {
   const currentLocale = locale;
-  const foundLocalizedContent = localizedContent?.find(
+  const foundLocalizedContent = _optionalChain([localizedContent, 'optionalAccess', _ => _.find, 'call', _2 => _2(
     (content2) => content2.locale === currentLocale
-  );
-  const content = foundLocalizedContent ?? localizedContent?.[0] ?? {};
+  )]);
+  const content = _nullishCoalesce(_nullishCoalesce(foundLocalizedContent, () => ( _optionalChain([localizedContent, 'optionalAccess', _3 => _3[0]]))), () => ( {}));
   return { content, currentLocale };
 };
 
@@ -66,8 +41,8 @@ var TypeMap = {
 var getCacheKey = (type, siteKey2 = "global", params) => {
   const key = TypeMap[type];
   const [fullSlug, ...otherParams] = params;
-  const slug = fullSlug?.split("/").slice(-1)[0] ?? "";
-  return `${siteKey2}/${key}/${slug}${otherParams?.length ? `:${otherParams.join(":")}` : ""}`;
+  const slug = _nullishCoalesce(_optionalChain([fullSlug, 'optionalAccess', _4 => _4.split, 'call', _5 => _5("/"), 'access', _6 => _6.slice, 'call', _7 => _7(-1), 'access', _8 => _8[0]]), () => ( ""));
+  return `${siteKey2}/${key}/${slug}${_optionalChain([otherParams, 'optionalAccess', _9 => _9.length]) ? `:${otherParams.join(":")}` : ""}`;
 };
 var cache = async ({
   type,
@@ -93,124 +68,6 @@ var cache = async ({
   return newData;
 };
 
-// src/client/sdk.gen.ts
-var import_client_fetch = require("@hey-api/client-fetch");
-var client = (0, import_client_fetch.createClient)((0, import_client_fetch.createConfig)());
-var getSite = (options) => {
-  return (options?.client ?? client).get({
-    ...options,
-    url: "/api/v2/{siteKey}/public/site"
-  });
-};
-var getEvents = (options) => {
-  return (options?.client ?? client).get({
-    ...options,
-    url: "/api/v2/{siteKey}/public/events"
-  });
-};
-var getEventDates = (options) => {
-  return (options?.client ?? client).get({
-    ...options,
-    url: "/api/v2/{siteKey}/public/events/dates"
-  });
-};
-var getEvent = (options) => {
-  return (options?.client ?? client).get({
-    ...options,
-    url: "/api/v2/{siteKey}/public/events/{slug}"
-  });
-};
-var getNews = (options) => {
-  return (options?.client ?? client).get({
-    ...options,
-    url: "/api/v2/{siteKey}/public/news"
-  });
-};
-var getNewsDates = (options) => {
-  return (options?.client ?? client).get({
-    ...options,
-    url: "/api/v2/{siteKey}/public/news/dates"
-  });
-};
-var getNewsArticle = (options) => {
-  return (options?.client ?? client).get({
-    ...options,
-    url: "/api/v2/{siteKey}/public/news/{slug}"
-  });
-};
-var getPages = (options) => {
-  return (options?.client ?? client).get({
-    ...options,
-    url: "/api/v2/{siteKey}/public/pages"
-  });
-};
-var getPage = (options) => {
-  return (options?.client ?? client).get({
-    ...options,
-    url: "/api/v2/{siteKey}/public/pages/{slug}"
-  });
-};
-var getProfiles = (options) => {
-  return (options?.client ?? client).get({
-    ...options,
-    url: "/api/v2/{siteKey}/public/profiles"
-  });
-};
-var getProfile = (options) => {
-  return (options?.client ?? client).get({
-    ...options,
-    url: "/api/v2/{siteKey}/public/profiles/{slug}"
-  });
-};
-var getProfileEvents = (options) => {
-  return (options?.client ?? client).get({
-    ...options,
-    url: "/api/v2/{siteKey}/public/profiles/{slug}/events"
-  });
-};
-var getProfileProducts = (options) => {
-  return (options?.client ?? client).get({
-    ...options,
-    url: "/api/v2/{siteKey}/public/profiles/{slug}/products"
-  });
-};
-var getProducts = (options) => {
-  return (options?.client ?? client).get({
-    ...options,
-    url: "/api/v2/{siteKey}/public/products"
-  });
-};
-var getProduct = (options) => {
-  return (options?.client ?? client).get({
-    ...options,
-    url: "/api/v2/{siteKey}/public/products/{slug}"
-  });
-};
-var searchSite = (options) => {
-  return (options?.client ?? client).get({
-    ...options,
-    url: "/api/v2/{siteKey}/public/search"
-  });
-};
-var getTags = (options) => {
-  return (options?.client ?? client).get({
-    ...options,
-    url: "/api/v2/{siteKey}/public/tags"
-  });
-};
-var listSiteDomains = (options) => {
-  return (options?.client ?? client).get({
-    ...options,
-    url: "/api/v2/{siteKey}/public/domains"
-  });
-};
-var getSiteByDomain = (options) => {
-  return (options?.client ?? client).get({
-    ...options,
-    url: "/api/v2/{siteKey}/public/domain/{domain}"
-  });
-};
-
 // src/main.ts
 var siteKey = process.env.VENUE_SITE_KEY;
 var apiKey = process.env.VENUE_API_KEY;
@@ -224,10 +81,10 @@ var defaultOptions = {
   headers,
   fetch: customFetch
 };
-client.setConfig(defaultOptions);
+_chunkVEEHC4YCjs.client.setConfig(defaultOptions);
 var setConfig = (params) => {
   siteKey = params.siteKey;
-  client.setConfig({ ...defaultOptions, ...params.options });
+  _chunkVEEHC4YCjs.client.setConfig({ ...defaultOptions, ...params.options });
 };
 var getSiteKey = () => siteKey;
 var withSiteKey = (key, fn) => {
@@ -240,7 +97,7 @@ var withSiteKey = (key, fn) => {
   }
 };
 var getSite2 = () => {
-  return getSite({
+  return _chunkVEEHC4YCjs.getSite.call(void 0, {
     path: {
       siteKey
     },
@@ -253,7 +110,7 @@ var getSiteKeyByDomain = ({ domain }) => {
     params: [domain],
     ttl: 24 * 60 * 60 * 1e3,
     // 24 hour
-    fetch: () => getSiteByDomain({
+    fetch: () => _chunkVEEHC4YCjs.getSiteByDomain.call(void 0, {
       path: {
         siteKey: "-",
         // this is arbitrary and may be fixed later
@@ -263,9 +120,9 @@ var getSiteKeyByDomain = ({ domain }) => {
     })
   });
 };
-var listSiteDomains2 = () => listSiteDomains({ path: { siteKey: "noop" } });
+var listSiteDomains2 = () => _chunkVEEHC4YCjs.listSiteDomains.call(void 0, { path: { siteKey: "noop" } });
 var getEvents2 = (params = {}) => {
-  return getEvents({
+  return _chunkVEEHC4YCjs.getEvents.call(void 0, {
     path: {
       siteKey
     },
@@ -273,7 +130,7 @@ var getEvents2 = (params = {}) => {
   });
 };
 var getEvent2 = (params) => {
-  return getEvent({
+  return _chunkVEEHC4YCjs.getEvent.call(void 0, {
     path: {
       ...params,
       siteKey
@@ -281,7 +138,7 @@ var getEvent2 = (params) => {
   });
 };
 var getEventDates2 = (params) => {
-  return getEventDates({
+  return _chunkVEEHC4YCjs.getEventDates.call(void 0, {
     path: {
       siteKey
     },
@@ -289,7 +146,7 @@ var getEventDates2 = (params) => {
   });
 };
 var getPages2 = (params = {}) => {
-  return getPages({
+  return _chunkVEEHC4YCjs.getPages.call(void 0, {
     path: {
       siteKey
     },
@@ -297,7 +154,7 @@ var getPages2 = (params = {}) => {
   });
 };
 var getPage2 = (params) => {
-  return getPage({
+  return _chunkVEEHC4YCjs.getPage.call(void 0, {
     path: {
       ...params,
       siteKey
@@ -305,7 +162,7 @@ var getPage2 = (params) => {
   });
 };
 var getNews2 = (params = {}) => {
-  return getNews({
+  return _chunkVEEHC4YCjs.getNews.call(void 0, {
     path: {
       siteKey
     },
@@ -313,7 +170,7 @@ var getNews2 = (params = {}) => {
   });
 };
 var getNewsArticle2 = (params) => {
-  return getNewsArticle({
+  return _chunkVEEHC4YCjs.getNewsArticle.call(void 0, {
     path: {
       ...params,
       siteKey
@@ -321,7 +178,7 @@ var getNewsArticle2 = (params) => {
   });
 };
 var getNewsDates2 = (params) => {
-  return getNewsDates({
+  return _chunkVEEHC4YCjs.getNewsDates.call(void 0, {
     path: {
       siteKey
     },
@@ -329,7 +186,7 @@ var getNewsDates2 = (params) => {
   });
 };
 var getProfiles2 = (params = {}) => {
-  return getProfiles({
+  return _chunkVEEHC4YCjs.getProfiles.call(void 0, {
     path: {
       siteKey
     },
@@ -337,7 +194,7 @@ var getProfiles2 = (params = {}) => {
   });
 };
 var getProfile2 = (params) => {
-  return getProfile({
+  return _chunkVEEHC4YCjs.getProfile.call(void 0, {
     path: {
       ...params,
       siteKey
@@ -346,7 +203,7 @@ var getProfile2 = (params) => {
 };
 var getProfileEvents2 = (params) => {
   const { slug, ...query } = params;
-  return getProfileEvents({
+  return _chunkVEEHC4YCjs.getProfileEvents.call(void 0, {
     path: {
       slug,
       siteKey
@@ -356,7 +213,7 @@ var getProfileEvents2 = (params) => {
 };
 var getProfileProducts2 = (params) => {
   const { slug, ...query } = params;
-  return getProfileProducts({
+  return _chunkVEEHC4YCjs.getProfileProducts.call(void 0, {
     path: {
       slug,
       siteKey
@@ -365,7 +222,7 @@ var getProfileProducts2 = (params) => {
   });
 };
 var getProducts2 = (params) => {
-  return getProducts({
+  return _chunkVEEHC4YCjs.getProducts.call(void 0, {
     path: {
       siteKey
     },
@@ -373,7 +230,7 @@ var getProducts2 = (params) => {
   });
 };
 var getProduct2 = (params) => {
-  return getProduct({
+  return _chunkVEEHC4YCjs.getProduct.call(void 0, {
     path: {
       ...params,
       siteKey
@@ -381,7 +238,7 @@ var getProduct2 = (params) => {
   });
 };
 var getTags2 = (params) => {
-  return getTags({
+  return _chunkVEEHC4YCjs.getTags.call(void 0, {
     path: {
       siteKey
     },
@@ -389,37 +246,36 @@ var getTags2 = (params) => {
   });
 };
 var searchSite2 = (params) => {
-  return searchSite({
+  return _chunkVEEHC4YCjs.searchSite.call(void 0, {
     path: {
       siteKey
     },
     query: params
   });
 };
-// Annotate the CommonJS export names for ESM import in node:
-0 && (module.exports = {
-  cache,
-  getEvent,
-  getEventDates,
-  getEvents,
-  getLocalizedContent,
-  getNews,
-  getNewsArticle,
-  getNewsDates,
-  getPage,
-  getPages,
-  getProduct,
-  getProducts,
-  getProfile,
-  getProfileEvents,
-  getProfileProducts,
-  getProfiles,
-  getSite,
-  getSiteKey,
-  getSiteKeyByDomain,
-  getTags,
-  listSiteDomains,
-  searchSite,
-  setConfig,
-  withSiteKey
-});
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+exports.cache = cache; exports.getEvent = getEvent2; exports.getEventDates = getEventDates2; exports.getEvents = getEvents2; exports.getLocalizedContent = getLocalizedContent; exports.getNews = getNews2; exports.getNewsArticle = getNewsArticle2; exports.getNewsDates = getNewsDates2; exports.getPage = getPage2; exports.getPages = getPages2; exports.getProduct = getProduct2; exports.getProducts = getProducts2; exports.getProfile = getProfile2; exports.getProfileEvents = getProfileEvents2; exports.getProfileProducts = getProfileProducts2; exports.getProfiles = getProfiles2; exports.getSite = getSite2; exports.getSiteKey = getSiteKey; exports.getSiteKeyByDomain = getSiteKeyByDomain; exports.getTags = getTags2; exports.listSiteDomains = listSiteDomains2; exports.searchSite = searchSite2; exports.setConfig = setConfig; exports.withSiteKey = withSiteKey;

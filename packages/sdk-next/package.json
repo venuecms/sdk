@@ -1,6 +1,6 @@
 {
   "name": "@venuecms/sdk-next",
-  "version": "2.2.0",
+  "version": "2.3.0",
   "author": "Scott Cazan",
   "description": "",
   "types": "dist/index.d.ts",
@@ -8,6 +8,11 @@
     ".": {
       "import": "./dist/index.mjs",
       "require": "./dist/index.js"
+    },
+    "./auth": {
+      "import": "./dist/auth/index.mjs",
+      "require": "./dist/auth/index.js",
+      "types": "./dist/auth/index.d.ts"
     },
     "./*": {
       "import": "./dist/components/*/index.mjs",
@@ -44,7 +49,7 @@
   },
   "dependencies": {
     "@types/react": "^19.0.8",
-    "@venuecms/sdk": "1.12.0",
+    "@venuecms/sdk": "1.13.0",
     "clsx": "^2.1.1",
     "markdown-to-jsx": "^7.7.3",
     "remove-markdown": "^0.6.0",

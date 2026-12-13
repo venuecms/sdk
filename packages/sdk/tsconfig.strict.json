@@ -1,0 +1,32 @@
+{
+  // The package compiles with `strict: false`, which `src/main.ts` relies on —
+  // `let apiKey: string = process.env.VENUE_API_KEY` does not typecheck under
+  // strict, and the generated client is not strict-clean either. That leaves
+  // hand-written code with no real type checking at all: an implicit `any` or
+  // an unguarded null passes the ordinary build.
+  //
+  // So the code written by hand is checked separately, under strict. Scoped to
+  // `src/auth` rather than applied to the package because widening it means
+  // fixing the generated client, which the next `pnpm generate` would undo.
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "noImplicitOverride": true,
+    "moduleResolution": "Bundler",
+    // The generated client and `@hey-api/client-fetch` are both reached from
+    // here and neither is strict-clean. `skipLibCheck` covers the dependency;
+    // this is why the include below stops at `src/auth`.
+    "skipLibCheck": true
+  },
+  "include": ["src/auth"],
+  // `isolation.test.ts` loads `src/main.ts` on purpose — proving the auth
+  // client does not inherit what that module configures is the whole point of
+  // it — and `main.ts` is one of the files that cannot compile under strict
+  // (`let apiKey: string = process.env.VENUE_API_KEY`). Widening its types to
+  // `string | undefined` only pushes the error into every call that passes the
+  // site key on, so it is left alone and the one test that reaches it is left
+  // to the ordinary build. Everything else under `src/auth`, implementation and
+  // tests alike, is checked here.
+  "exclude": ["src/auth/isolation.test.ts"]
+}

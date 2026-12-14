@@ -1,0 +1,9 @@
+{
+  // The auth entry point gets its own run instead of a second `entryPoints`
+  // item in typedoc.json: with two entry points typedoc nests every existing
+  // page under `index/`, which would move the whole published reference.
+  "extends": ["./typedoc.json"],
+  "entryPoints": ["src/auth/index.ts"],
+  "out": "../docs/sdk/Reference/auth",
+  "categoryOrder": ["Auth", "Other"],
+}

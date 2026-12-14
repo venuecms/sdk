@@ -6,7 +6,7 @@
     "generate": "openapi-ts -i https://app.venuecms.com/api/v2/openapi.json -o src/client -c @hey-api/client-fetch",
     "build:lib": "tsup --config ./tsup.config.ts",
     "build:sdk": "pnpm run generate && pnpm run build:lib",
-    "build:docs": "typedoc --options ./typedoc.json",
+    "build:docs": "typedoc --options ./typedoc.json && typedoc --options ./typedoc.auth.json",
     "build:all": "pnpm generate && pnpm typecheck && pnpm test && pnpm build:lib && pnpm build:docs",
     "test": "vitest run",
     "typecheck": "tsc --noEmit && tsc --noEmit -p tsconfig.strict.json"

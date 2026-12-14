@@ -8,12 +8,12 @@
 type GetEventProfilesData = object;
 ```
 
-Defined in: [packages/sdk/src/client/types.gen.ts:4917](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L4917)
+Defined in: [packages/sdk/src/client/types.gen.ts:5655](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L5655)
 
 ## Type declaration
 
 | Name | Type | Defined in |
 | ------ | ------ | ------ |
-| <a id="path"></a> `path` | `object` | [packages/sdk/src/client/types.gen.ts:4918](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L4918) |
-| `path.eventId` | `string` | [packages/sdk/src/client/types.gen.ts:4919](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L4919) |
-| `path.siteKey` | `string` | [packages/sdk/src/client/types.gen.ts:4920](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L4920) |
+| <a id="path"></a> `path` | `object` | [packages/sdk/src/client/types.gen.ts:5656](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L5656) |
+| `path.eventId` | `string` | [packages/sdk/src/client/types.gen.ts:5657](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L5657) |
+| `path.siteKey` | `string` | [packages/sdk/src/client/types.gen.ts:5658](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L5658) |

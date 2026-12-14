@@ -16,7 +16,7 @@ function getNewsArticle(params): Promise<
 } & object>
 ```
 
-Defined in: [packages/sdk/src/main.ts:244](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/main.ts#L244)
+Defined in: [packages/sdk/src/main.ts:244](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/main.ts#L244)
 
 Get a single news item using the slug
 

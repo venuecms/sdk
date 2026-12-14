@@ -8,11 +8,11 @@
 type Location = object;
 ```
 
-Defined in: [packages/sdk/dist/index.d.mts:544](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L544)
+Defined in: [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:684](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L684)
 
 ## Type declaration
 
 | Name | Type | Defined in |
 | ------ | ------ | ------ |
-| <a id="id"></a> `id` | `string` | [packages/sdk/dist/index.d.mts:545](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L545) |
-| <a id="siteid"></a> `siteId` | `string` | [packages/sdk/dist/index.d.mts:546](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L546) |
+| <a id="id"></a> `id` | `string` | [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:685](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L685) |
+| <a id="siteid"></a> `siteId` | `string` | [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:686](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L686) |

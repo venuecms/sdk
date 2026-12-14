@@ -8,13 +8,13 @@
 type RemoveRoleFromPageData = object;
 ```
 
-Defined in: [packages/sdk/dist/index.d.mts:2497](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L2497)
+Defined in: [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:3043](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L3043)
 
 ## Type declaration
 
 | Name | Type | Defined in |
 | ------ | ------ | ------ |
-| <a id="path"></a> `path` | `object` | [packages/sdk/dist/index.d.mts:2498](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L2498) |
-| `path.pageId` | `string` | [packages/sdk/dist/index.d.mts:2499](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L2499) |
-| `path.roleId` | `string` | [packages/sdk/dist/index.d.mts:2500](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L2500) |
-| `path.siteKey` | `string` | [packages/sdk/dist/index.d.mts:2501](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L2501) |
+| <a id="path"></a> `path` | `object` | [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:3044](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L3044) |
+| `path.pageId` | `string` | [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:3045](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L3045) |
+| `path.roleId` | `string` | [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:3046](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L3046) |
+| `path.siteKey` | `string` | [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:3047](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L3047) |

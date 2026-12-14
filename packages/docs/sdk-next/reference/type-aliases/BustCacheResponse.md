@@ -8,11 +8,11 @@
 type BustCacheResponse = object;
 ```
 
-Defined in: [packages/sdk/dist/index.d.mts:197](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L197)
+Defined in: [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:204](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L204)
 
 ## Type declaration
 
 | Name | Type | Defined in |
 | ------ | ------ | ------ |
-| <a id="error"></a> `error`? | `string` | [packages/sdk/dist/index.d.mts:202](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L202) |
-| <a id="results"></a> `results`? | `object`[] | [packages/sdk/dist/index.d.mts:198](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L198) |
+| <a id="error"></a> `error`? | `string` | [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:209](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L209) |
+| <a id="results"></a> `results`? | `object`[] | [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:205](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L205) |

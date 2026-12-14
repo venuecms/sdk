@@ -8,14 +8,14 @@
 type ListEventsData = object;
 ```
 
-Defined in: [packages/sdk/dist/index.d.mts:3867](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L3867)
+Defined in: [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:4462](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L4462)
 
 ## Type declaration
 
 | Name | Type | Defined in |
 | ------ | ------ | ------ |
-| <a id="path"></a> `path` | `object` | [packages/sdk/dist/index.d.mts:3868](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L3868) |
-| `path.siteKey` | `string` | [packages/sdk/dist/index.d.mts:3869](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L3869) |
-| <a id="query"></a> `query`? | `object` | [packages/sdk/dist/index.d.mts:3871](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L3871) |
-| `query.includeSubEvents`? | `"true"` \| `"false"` | [packages/sdk/dist/index.d.mts:3872](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L3872) |
-| `query.query`? | `string` | [packages/sdk/dist/index.d.mts:3873](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L3873) |
+| <a id="path"></a> `path` | `object` | [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:4463](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L4463) |
+| `path.siteKey` | `string` | [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:4464](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L4464) |
+| <a id="query"></a> `query`? | `object` | [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:4466](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L4466) |
+| `query.includeSubEvents`? | `"true"` \| `"false"` | [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:4467](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L4467) |
+| `query.query`? | `string` | [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:4468](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L4468) |

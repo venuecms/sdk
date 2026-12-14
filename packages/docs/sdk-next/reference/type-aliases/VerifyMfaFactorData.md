@@ -8,12 +8,12 @@
 type VerifyMfaFactorData = object;
 ```
 
-Defined in: [packages/sdk/dist/index.d.mts:2200](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L2200)
+Defined in: [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:2735](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L2735)
 
 ## Type declaration
 
 | Name | Type | Defined in |
 | ------ | ------ | ------ |
-| <a id="body"></a> `body`? | [`MfaVerifyInput`](MfaVerifyInput.md) | [packages/sdk/dist/index.d.mts:2201](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L2201) |
-| <a id="path"></a> `path` | `object` | [packages/sdk/dist/index.d.mts:2202](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L2202) |
-| `path.siteKey` | `string` | [packages/sdk/dist/index.d.mts:2203](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L2203) |
+| <a id="body"></a> `body`? | [`MfaVerifyInput`](MfaVerifyInput.md) | [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:2736](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L2736) |
+| <a id="path"></a> `path` | `object` | [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:2737](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L2737) |
+| `path.siteKey` | `string` | [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:2738](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L2738) |

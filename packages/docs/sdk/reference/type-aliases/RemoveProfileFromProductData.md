@@ -8,13 +8,13 @@
 type RemoveProfileFromProductData = object;
 ```
 
-Defined in: [packages/sdk/src/client/types.gen.ts:4228](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L4228)
+Defined in: [packages/sdk/src/client/types.gen.ts:4892](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L4892)
 
 ## Type declaration
 
 | Name | Type | Defined in |
 | ------ | ------ | ------ |
-| <a id="path"></a> `path` | `object` | [packages/sdk/src/client/types.gen.ts:4229](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L4229) |
-| `path.productId` | `string` | [packages/sdk/src/client/types.gen.ts:4230](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L4230) |
-| `path.profileId` | `string` | [packages/sdk/src/client/types.gen.ts:4231](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L4231) |
-| `path.siteKey` | `string` | [packages/sdk/src/client/types.gen.ts:4232](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L4232) |
+| <a id="path"></a> `path` | `object` | [packages/sdk/src/client/types.gen.ts:4893](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L4893) |
+| `path.productId` | `string` | [packages/sdk/src/client/types.gen.ts:4894](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L4894) |
+| `path.profileId` | `string` | [packages/sdk/src/client/types.gen.ts:4895](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L4895) |
+| `path.siteKey` | `string` | [packages/sdk/src/client/types.gen.ts:4896](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L4896) |

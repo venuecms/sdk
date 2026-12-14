@@ -8,13 +8,13 @@
 type WebsiteDomainStatus = object;
 ```
 
-Defined in: [packages/sdk/src/client/types.gen.ts:1710](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L1710)
+Defined in: [packages/sdk/src/client/types.gen.ts:1988](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L1988)
 
 ## Type declaration
 
 | Name | Type | Defined in |
 | ------ | ------ | ------ |
-| <a id="domain"></a> `domain` | `string` | [packages/sdk/src/client/types.gen.ts:1712](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L1712) |
-| <a id="mode"></a> `mode` | `"template"` \| `"api-only"` | [packages/sdk/src/client/types.gen.ts:1711](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L1711) |
-| <a id="records"></a> `records` | `object`[] | [packages/sdk/src/client/types.gen.ts:1714](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L1714) |
-| <a id="verified"></a> `verified` | `boolean` | [packages/sdk/src/client/types.gen.ts:1713](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L1713) |
+| <a id="domain"></a> `domain` | `string` | [packages/sdk/src/client/types.gen.ts:1990](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L1990) |
+| <a id="mode"></a> `mode` | `"template"` \| `"api-only"` | [packages/sdk/src/client/types.gen.ts:1989](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L1989) |
+| <a id="records"></a> `records` | `object`[] | [packages/sdk/src/client/types.gen.ts:1992](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L1992) |
+| <a id="verified"></a> `verified` | `boolean` | [packages/sdk/src/client/types.gen.ts:1991](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L1991) |

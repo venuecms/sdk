@@ -11,7 +11,7 @@ function getSite(): Promise<{
 }>
 ```
 
-Defined in: [packages/sdk-next/src/lib/api/index.ts:47](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk-next/src/lib/api/index.ts#L47)
+Defined in: [packages/sdk-next/src/lib/api/index.ts:47](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk-next/src/lib/api/index.ts#L47)
 
 Get the site configured via the siteKey (cached)
 

@@ -8,10 +8,10 @@
 type AddLocaleToProfileInput = object;
 ```
 
-Defined in: [packages/sdk/dist/index.d.mts:70](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L70)
+Defined in: [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:68](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L68)
 
 ## Type declaration
 
 | Name | Type | Defined in |
 | ------ | ------ | ------ |
-| <a id="locale"></a> `locale` | `string` | [packages/sdk/dist/index.d.mts:71](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L71) |
+| <a id="locale"></a> `locale` | `string` | [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:69](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L69) |

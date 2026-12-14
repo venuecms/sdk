@@ -8,11 +8,11 @@
 type MfaFactorsList = object;
 ```
 
-Defined in: [packages/sdk/dist/index.d.mts:712](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L712)
+Defined in: [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:898](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L898)
 
 ## Type declaration
 
 | Name | Type | Defined in |
 | ------ | ------ | ------ |
-| <a id="count"></a> `count` | `number` | [packages/sdk/dist/index.d.mts:719](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L719) |
-| <a id="records"></a> `records` | `object`[] | [packages/sdk/dist/index.d.mts:713](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L713) |
+| <a id="count"></a> `count` | `number` | [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:905](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L905) |
+| <a id="records"></a> `records` | `object`[] | [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:899](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L899) |

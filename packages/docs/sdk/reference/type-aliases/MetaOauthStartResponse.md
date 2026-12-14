@@ -8,10 +8,10 @@
 type MetaOauthStartResponse = object;
 ```
 
-Defined in: [packages/sdk/src/client/types.gen.ts:827](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L827)
+Defined in: [packages/sdk/src/client/types.gen.ts:1042](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L1042)
 
 ## Type declaration
 
 | Name | Type | Defined in |
 | ------ | ------ | ------ |
-| <a id="authorizeurl"></a> `authorizeUrl` | `string` | [packages/sdk/src/client/types.gen.ts:828](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L828) |
+| <a id="authorizeurl"></a> `authorizeUrl` | `string` | [packages/sdk/src/client/types.gen.ts:1043](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L1043) |

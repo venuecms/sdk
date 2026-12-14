@@ -8,14 +8,14 @@
 type UpdateTicketOnEventData = object;
 ```
 
-Defined in: [packages/sdk/src/client/types.gen.ts:5186](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L5186)
+Defined in: [packages/sdk/src/client/types.gen.ts:5924](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L5924)
 
 ## Type declaration
 
 | Name | Type | Defined in |
 | ------ | ------ | ------ |
-| <a id="body"></a> `body`? | [`UpdateTicketOnEventInput`](UpdateTicketOnEventInput.md) | [packages/sdk/src/client/types.gen.ts:5187](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L5187) |
-| <a id="path"></a> `path` | `object` | [packages/sdk/src/client/types.gen.ts:5188](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L5188) |
-| `path.eventId` | `string` | [packages/sdk/src/client/types.gen.ts:5189](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L5189) |
-| `path.siteKey` | `string` | [packages/sdk/src/client/types.gen.ts:5190](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L5190) |
-| `path.ticketId` | `string` | [packages/sdk/src/client/types.gen.ts:5191](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L5191) |
+| <a id="body"></a> `body`? | [`UpdateTicketOnEventInput`](UpdateTicketOnEventInput.md) | [packages/sdk/src/client/types.gen.ts:5925](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L5925) |
+| <a id="path"></a> `path` | `object` | [packages/sdk/src/client/types.gen.ts:5926](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L5926) |
+| `path.eventId` | `string` | [packages/sdk/src/client/types.gen.ts:5927](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L5927) |
+| `path.siteKey` | `string` | [packages/sdk/src/client/types.gen.ts:5928](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L5928) |
+| `path.ticketId` | `string` | [packages/sdk/src/client/types.gen.ts:5929](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L5929) |

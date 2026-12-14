@@ -8,11 +8,11 @@
 type GetBackendProfileResponse = Profile & object;
 ```
 
-Defined in: [packages/sdk/src/client/types.gen.ts:3238](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L3238)
+Defined in: [packages/sdk/src/client/types.gen.ts:3901](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L3901)
 
 ## Type declaration
 
 | Name | Type | Defined in |
 | ------ | ------ | ------ |
-| `id` | `string` | [packages/sdk/src/client/types.gen.ts:3239](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L3239) |
-| `siteId` | `string` | [packages/sdk/src/client/types.gen.ts:3240](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L3240) |
+| `id` | `string` | [packages/sdk/src/client/types.gen.ts:3902](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L3902) |
+| `siteId` | `string` | [packages/sdk/src/client/types.gen.ts:3903](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L3903) |

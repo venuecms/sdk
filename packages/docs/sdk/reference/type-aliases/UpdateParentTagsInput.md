@@ -8,10 +8,10 @@
 type UpdateParentTagsInput = object;
 ```
 
-Defined in: [packages/sdk/src/client/types.gen.ts:1590](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L1590)
+Defined in: [packages/sdk/src/client/types.gen.ts:1855](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L1855)
 
 ## Type declaration
 
 | Name | Type | Defined in |
 | ------ | ------ | ------ |
-| <a id="parenttagids"></a> `parentTagIds` | `string`[] | [packages/sdk/src/client/types.gen.ts:1591](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L1591) |
+| <a id="parenttagids"></a> `parentTagIds` | `string`[] | [packages/sdk/src/client/types.gen.ts:1856](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L1856) |

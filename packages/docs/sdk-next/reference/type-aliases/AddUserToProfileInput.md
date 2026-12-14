@@ -8,10 +8,10 @@
 type AddUserToProfileInput = object;
 ```
 
-Defined in: [packages/sdk/dist/index.d.mts:112](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L112)
+Defined in: [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:118](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L118)
 
 ## Type declaration
 
 | Name | Type | Defined in |
 | ------ | ------ | ------ |
-| <a id="userid"></a> `userId` | `string` | [packages/sdk/dist/index.d.mts:113](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L113) |
+| <a id="userid"></a> `userId` | `string` | [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:119](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L119) |

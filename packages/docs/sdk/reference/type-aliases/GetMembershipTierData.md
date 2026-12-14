@@ -8,12 +8,12 @@
 type GetMembershipTierData = object;
 ```
 
-Defined in: [packages/sdk/src/client/types.gen.ts:4549](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L4549)
+Defined in: [packages/sdk/src/client/types.gen.ts:5237](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L5237)
 
 ## Type declaration
 
 | Name | Type | Defined in |
 | ------ | ------ | ------ |
-| <a id="path"></a> `path` | `object` | [packages/sdk/src/client/types.gen.ts:4550](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L4550) |
-| `path.id` | `string` | [packages/sdk/src/client/types.gen.ts:4551](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L4551) |
-| `path.siteKey` | `string` | [packages/sdk/src/client/types.gen.ts:4552](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L4552) |
+| <a id="path"></a> `path` | `object` | [packages/sdk/src/client/types.gen.ts:5238](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L5238) |
+| `path.id` | `string` | [packages/sdk/src/client/types.gen.ts:5239](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L5239) |
+| `path.siteKey` | `string` | [packages/sdk/src/client/types.gen.ts:5240](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L5240) |

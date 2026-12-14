@@ -8,12 +8,12 @@
 type DeleteEventLivestreamData = object;
 ```
 
-Defined in: [packages/sdk/src/client/types.gen.ts:4764](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L4764)
+Defined in: [packages/sdk/src/client/types.gen.ts:5491](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L5491)
 
 ## Type declaration
 
 | Name | Type | Defined in |
 | ------ | ------ | ------ |
-| <a id="path"></a> `path` | `object` | [packages/sdk/src/client/types.gen.ts:4765](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L4765) |
-| `path.mediaItemId` | `string` | [packages/sdk/src/client/types.gen.ts:4766](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L4766) |
-| `path.siteKey` | `string` | [packages/sdk/src/client/types.gen.ts:4767](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L4767) |
+| <a id="path"></a> `path` | `object` | [packages/sdk/src/client/types.gen.ts:5492](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L5492) |
+| `path.mediaItemId` | `string` | [packages/sdk/src/client/types.gen.ts:5493](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L5493) |
+| `path.siteKey` | `string` | [packages/sdk/src/client/types.gen.ts:5494](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L5494) |

@@ -8,10 +8,10 @@
 type AddRoleToMediaItemInput = object;
 ```
 
-Defined in: [packages/sdk/src/client/types.gen.ts:120](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L120)
+Defined in: [packages/sdk/src/client/types.gen.ts:126](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L126)
 
 ## Type declaration
 
 | Name | Type | Defined in |
 | ------ | ------ | ------ |
-| <a id="roleid"></a> `roleId` | `string` | [packages/sdk/src/client/types.gen.ts:121](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L121) |
+| <a id="roleid"></a> `roleId` | `string` | [packages/sdk/src/client/types.gen.ts:127](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L127) |

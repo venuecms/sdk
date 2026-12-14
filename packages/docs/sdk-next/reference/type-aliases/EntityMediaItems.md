@@ -8,11 +8,11 @@
 type EntityMediaItems = object;
 ```
 
-Defined in: [packages/sdk/dist/index.d.mts:387](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L387)
+Defined in: [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:507](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L507)
 
 ## Type declaration
 
 | Name | Type | Defined in |
 | ------ | ------ | ------ |
-| <a id="count"></a> `count` | `number` | [packages/sdk/dist/index.d.mts:392](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L392) |
-| <a id="records"></a> `records` | `object`[] | [packages/sdk/dist/index.d.mts:388](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L388) |
+| <a id="count"></a> `count` | `number` | [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:512](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L512) |
+| <a id="records"></a> `records` | `object`[] | [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:508](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L508) |

@@ -8,10 +8,10 @@
 type TagGraphListResponse = object;
 ```
 
-Defined in: [packages/sdk/src/client/types.gen.ts:1395](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L1395)
+Defined in: [packages/sdk/src/client/types.gen.ts:1643](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L1643)
 
 ## Type declaration
 
 | Name | Type | Defined in |
 | ------ | ------ | ------ |
-| <a id="records"></a> `records` | `object`[] | [packages/sdk/src/client/types.gen.ts:1396](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L1396) |
+| <a id="records"></a> `records` | `object`[] | [packages/sdk/src/client/types.gen.ts:1644](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L1644) |

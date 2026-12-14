@@ -8,4 +8,4 @@
 type UpdateProfileOrderOnPageResponse = unknown;
 ```
 
-Defined in: [packages/sdk/dist/index.d.mts:2568](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L2568)
+Defined in: [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:3114](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L3114)

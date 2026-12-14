@@ -8,11 +8,11 @@
 type CreateProductResponse = Product & object;
 ```
 
-Defined in: [packages/sdk/dist/index.d.mts:3254](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L3254)
+Defined in: [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:3801](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L3801)
 
 ## Type declaration
 
 | Name | Type | Defined in |
 | ------ | ------ | ------ |
-| `id` | `string` | [packages/sdk/dist/index.d.mts:3255](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L3255) |
-| `siteId` | `string` | [packages/sdk/dist/index.d.mts:3256](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L3256) |
+| `id` | `string` | [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:3802](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L3802) |
+| `siteId` | `string` | [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:3803](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L3803) |

@@ -8,10 +8,10 @@
 type TicketRecordResponse = object;
 ```
 
-Defined in: [packages/sdk/dist/index.d.mts:1257](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L1257)
+Defined in: [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:1473](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L1473)
 
 ## Type declaration
 
 | Name | Type | Defined in |
 | ------ | ------ | ------ |
-| <a id="records"></a> `records` | [`Ticket`](Ticket.md) | [packages/sdk/dist/index.d.mts:1258](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L1258) |
+| <a id="records"></a> `records` | [`Ticket`](Ticket.md) | [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:1474](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L1474) |

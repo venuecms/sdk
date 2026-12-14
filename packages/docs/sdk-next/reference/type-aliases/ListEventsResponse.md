@@ -8,10 +8,10 @@
 type ListEventsResponse = object;
 ```
 
-Defined in: [packages/sdk/dist/index.d.mts:3876](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L3876)
+Defined in: [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:4471](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L4471)
 
 ## Type declaration
 
 | Name | Type | Defined in |
 | ------ | ------ | ------ |
-| <a id="records"></a> `records` | [`EventRecord`](EventRecord.md)[] | [packages/sdk/dist/index.d.mts:3877](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L3877) |
+| <a id="records"></a> `records` | [`EventRecord`](EventRecord.md)[] | [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:4472](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L4472) |

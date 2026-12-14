@@ -8,10 +8,10 @@
 type GoogleOauthStartResponse = object;
 ```
 
-Defined in: [packages/sdk/dist/index.d.mts:489](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L489)
+Defined in: [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:609](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L609)
 
 ## Type declaration
 
 | Name | Type | Defined in |
 | ------ | ------ | ------ |
-| <a id="authorizeurl"></a> `authorizeUrl` | `string` | [packages/sdk/dist/index.d.mts:490](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L490) |
+| <a id="authorizeurl"></a> `authorizeUrl` | `string` | [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:610](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L610) |

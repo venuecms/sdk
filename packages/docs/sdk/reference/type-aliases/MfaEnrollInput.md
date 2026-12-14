@@ -8,10 +8,10 @@
 type MfaEnrollInput = object;
 ```
 
-Defined in: [packages/sdk/src/client/types.gen.ts:845](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L845)
+Defined in: [packages/sdk/src/client/types.gen.ts:1060](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L1060)
 
 ## Type declaration
 
 | Name | Type | Defined in |
 | ------ | ------ | ------ |
-| <a id="friendlyname"></a> `friendlyName`? | `string` | [packages/sdk/src/client/types.gen.ts:846](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L846) |
+| <a id="friendlyname"></a> `friendlyName`? | `string` | [packages/sdk/src/client/types.gen.ts:1061](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L1061) |

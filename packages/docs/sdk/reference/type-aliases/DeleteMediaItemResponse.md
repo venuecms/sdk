@@ -8,10 +8,10 @@
 type DeleteMediaItemResponse = object;
 ```
 
-Defined in: [packages/sdk/src/client/types.gen.ts:2621](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L2621)
+Defined in: [packages/sdk/src/client/types.gen.ts:3270](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L3270)
 
 ## Type declaration
 
 | Name | Type | Defined in |
 | ------ | ------ | ------ |
-| <a id="success"></a> `success` | `boolean` | [packages/sdk/src/client/types.gen.ts:2622](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L2622) |
+| <a id="success"></a> `success` | `boolean` | [packages/sdk/src/client/types.gen.ts:3271](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L3271) |

@@ -8,12 +8,12 @@
 type GetLocationNotesData = object;
 ```
 
-Defined in: [packages/sdk/src/client/types.gen.ts:3912](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L3912)
+Defined in: [packages/sdk/src/client/types.gen.ts:4576](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L4576)
 
 ## Type declaration
 
 | Name | Type | Defined in |
 | ------ | ------ | ------ |
-| <a id="path"></a> `path` | `object` | [packages/sdk/src/client/types.gen.ts:3913](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L3913) |
-| `path.locationId` | `string` | [packages/sdk/src/client/types.gen.ts:3914](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L3914) |
-| `path.siteKey` | `string` | [packages/sdk/src/client/types.gen.ts:3915](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L3915) |
+| <a id="path"></a> `path` | `object` | [packages/sdk/src/client/types.gen.ts:4577](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L4577) |
+| `path.locationId` | `string` | [packages/sdk/src/client/types.gen.ts:4578](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L4578) |
+| `path.siteKey` | `string` | [packages/sdk/src/client/types.gen.ts:4579](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L4579) |

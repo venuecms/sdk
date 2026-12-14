@@ -8,7 +8,7 @@
 function withSiteKey<T>(key, fn): T
 ```
 
-Defined in: [packages/sdk/dist/index.d.mts:4307](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L4307)
+Defined in: [packages/sdk/dist/index.d.mts:87](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/index.d.mts#L87)
 
 Runs `fn` against an explicit siteKey, restoring the configured one after.
 

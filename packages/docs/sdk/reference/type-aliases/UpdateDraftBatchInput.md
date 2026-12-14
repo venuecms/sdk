@@ -8,13 +8,15 @@
 type UpdateDraftBatchInput = object;
 ```
 
-Defined in: [packages/sdk/src/client/types.gen.ts:1512](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L1512)
+Defined in: [packages/sdk/src/client/types.gen.ts:1768](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L1768)
 
 ## Type declaration
 
 | Name | Type | Defined in |
 | ------ | ------ | ------ |
-| <a id="name"></a> `name`? | `string` | [packages/sdk/src/client/types.gen.ts:1513](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L1513) |
-| <a id="recipients"></a> `recipients`? | [`Recipient`](Recipient.md)[] | [packages/sdk/src/client/types.gen.ts:1516](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L1516) |
-| <a id="subject"></a> `subject`? | `string` | [packages/sdk/src/client/types.gen.ts:1515](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L1515) |
-| <a id="templatekey"></a> `templateKey`? | `string` | [packages/sdk/src/client/types.gen.ts:1514](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L1514) |
+| <a id="audience"></a> `audience`? | [`EmailAudience`](EmailAudience.md) | [packages/sdk/src/client/types.gen.ts:1774](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L1774) |
+| <a id="localizedcontent"></a> `localizedContent`? | [`EmailBatchContent`](EmailBatchContent.md)[] | [packages/sdk/src/client/types.gen.ts:1772](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L1772) |
+| <a id="name"></a> `name`? | `string` | [packages/sdk/src/client/types.gen.ts:1769](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L1769) |
+| <a id="recipients"></a> `recipients`? | [`Recipient`](Recipient.md)[] | [packages/sdk/src/client/types.gen.ts:1773](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L1773) |
+| <a id="subject"></a> `subject`? | `string` | [packages/sdk/src/client/types.gen.ts:1771](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L1771) |
+| <a id="templatekey"></a> `templateKey`? | `string` | [packages/sdk/src/client/types.gen.ts:1770](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L1770) |

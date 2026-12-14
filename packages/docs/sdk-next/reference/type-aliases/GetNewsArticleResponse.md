@@ -8,10 +8,10 @@
 type GetNewsArticleResponse = Page & object;
 ```
 
-Defined in: [packages/sdk/dist/index.d.mts:1634](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L1634)
+Defined in: [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:1958](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L1958)
 
 ## Type declaration
 
 | Name | Type | Defined in |
 | ------ | ------ | ------ |
-| `parent`? | `object` | [packages/sdk/dist/index.d.mts:1635](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L1635) |
+| `parent`? | `object` | [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:1959](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L1959) |

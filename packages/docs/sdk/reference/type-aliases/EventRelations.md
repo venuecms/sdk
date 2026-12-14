@@ -8,11 +8,11 @@
 type EventRelations = object;
 ```
 
-Defined in: [packages/sdk/src/client/types.gen.ts:575](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L575)
+Defined in: [packages/sdk/src/client/types.gen.ts:717](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L717)
 
 ## Type declaration
 
 | Name | Type | Defined in |
 | ------ | ------ | ------ |
-| <a id="children"></a> `children`? | [`EventReference`](EventReference.md)[] | [packages/sdk/src/client/types.gen.ts:577](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L577) |
-| <a id="parents"></a> `parents`? | [`EventReference`](EventReference.md)[] | [packages/sdk/src/client/types.gen.ts:576](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L576) |
+| <a id="children"></a> `children`? | [`EventReference`](EventReference.md)[] | [packages/sdk/src/client/types.gen.ts:719](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L719) |
+| <a id="parents"></a> `parents`? | [`EventReference`](EventReference.md)[] | [packages/sdk/src/client/types.gen.ts:718](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L718) |

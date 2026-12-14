@@ -8,12 +8,12 @@
 type CreateRoleData = object;
 ```
 
-Defined in: [packages/sdk/src/client/types.gen.ts:3728](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L3728)
+Defined in: [packages/sdk/src/client/types.gen.ts:4392](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L4392)
 
 ## Type declaration
 
 | Name | Type | Defined in |
 | ------ | ------ | ------ |
-| <a id="body"></a> `body`? | [`CreateRoleInput`](CreateRoleInput.md) | [packages/sdk/src/client/types.gen.ts:3729](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L3729) |
-| <a id="path"></a> `path` | `object` | [packages/sdk/src/client/types.gen.ts:3730](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L3730) |
-| `path.siteKey` | `string` | [packages/sdk/src/client/types.gen.ts:3731](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L3731) |
+| <a id="body"></a> `body`? | [`CreateRoleInput`](CreateRoleInput.md) | [packages/sdk/src/client/types.gen.ts:4393](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L4393) |
+| <a id="path"></a> `path` | `object` | [packages/sdk/src/client/types.gen.ts:4394](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L4394) |
+| `path.siteKey` | `string` | [packages/sdk/src/client/types.gen.ts:4395](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L4395) |

@@ -8,10 +8,10 @@
 type ImageDescriptionInput = object;
 ```
 
-Defined in: [packages/sdk/dist/index.d.mts:501](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L501)
+Defined in: [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:621](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L621)
 
 ## Type declaration
 
 | Name | Type | Defined in |
 | ------ | ------ | ------ |
-| <a id="imageurl"></a> `imageUrl` | `string` | [packages/sdk/dist/index.d.mts:502](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L502) |
+| <a id="imageurl"></a> `imageUrl` | `string` | [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:622](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L622) |

@@ -8,12 +8,12 @@
 type UpdateMediaItemOrderData = object;
 ```
 
-Defined in: [packages/sdk/src/client/types.gen.ts:2512](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L2512)
+Defined in: [packages/sdk/src/client/types.gen.ts:3161](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L3161)
 
 ## Type declaration
 
 | Name | Type | Defined in |
 | ------ | ------ | ------ |
-| <a id="body"></a> `body`? | [`UpdateMediaItemOrderInput`](UpdateMediaItemOrderInput.md) | [packages/sdk/src/client/types.gen.ts:2513](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L2513) |
-| <a id="path"></a> `path` | `object` | [packages/sdk/src/client/types.gen.ts:2514](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L2514) |
-| `path.siteKey` | `string` | [packages/sdk/src/client/types.gen.ts:2515](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L2515) |
+| <a id="body"></a> `body`? | [`UpdateMediaItemOrderInput`](UpdateMediaItemOrderInput.md) | [packages/sdk/src/client/types.gen.ts:3162](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L3162) |
+| <a id="path"></a> `path` | `object` | [packages/sdk/src/client/types.gen.ts:3163](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L3163) |
+| `path.siteKey` | `string` | [packages/sdk/src/client/types.gen.ts:3164](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L3164) |

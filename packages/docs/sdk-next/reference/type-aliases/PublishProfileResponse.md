@@ -8,4 +8,4 @@
 type PublishProfileResponse = PublishState;
 ```
 
-Defined in: [packages/sdk/dist/index.d.mts:2718](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L2718)
+Defined in: [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:3264](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L3264)

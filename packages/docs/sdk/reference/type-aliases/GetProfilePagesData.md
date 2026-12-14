@@ -8,12 +8,12 @@
 type GetProfilePagesData = object;
 ```
 
-Defined in: [packages/sdk/src/client/types.gen.ts:3293](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L3293)
+Defined in: [packages/sdk/src/client/types.gen.ts:3956](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L3956)
 
 ## Type declaration
 
 | Name | Type | Defined in |
 | ------ | ------ | ------ |
-| <a id="path"></a> `path` | `object` | [packages/sdk/src/client/types.gen.ts:3294](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L3294) |
-| `path.profileId` | `string` | [packages/sdk/src/client/types.gen.ts:3295](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L3295) |
-| `path.siteKey` | `string` | [packages/sdk/src/client/types.gen.ts:3296](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L3296) |
+| <a id="path"></a> `path` | `object` | [packages/sdk/src/client/types.gen.ts:3957](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L3957) |
+| `path.profileId` | `string` | [packages/sdk/src/client/types.gen.ts:3958](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L3958) |
+| `path.siteKey` | `string` | [packages/sdk/src/client/types.gen.ts:3959](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L3959) |

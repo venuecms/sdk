@@ -8,11 +8,11 @@
 type MfaVerifyInput = object;
 ```
 
-Defined in: [packages/sdk/dist/index.d.mts:727](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L727)
+Defined in: [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:913](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L913)
 
 ## Type declaration
 
 | Name | Type | Defined in |
 | ------ | ------ | ------ |
-| <a id="code"></a> `code` | `string` | [packages/sdk/dist/index.d.mts:729](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L729) |
-| <a id="factorid"></a> `factorId` | `string` | [packages/sdk/dist/index.d.mts:728](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L728) |
+| <a id="code"></a> `code` | `string` | [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:915](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L915) |
+| <a id="factorid"></a> `factorId` | `string` | [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:914](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L914) |

@@ -8,4 +8,4 @@
 type AddTicketToEventError = unknown;
 ```
 
-Defined in: [packages/sdk/src/client/types.gen.ts:5184](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L5184)
+Defined in: [packages/sdk/src/client/types.gen.ts:5922](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L5922)

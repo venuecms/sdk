@@ -8,10 +8,10 @@
 type UpdateUserOnEventInput = object;
 ```
 
-Defined in: [packages/sdk/src/client/types.gen.ts:1657](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L1657)
+Defined in: [packages/sdk/src/client/types.gen.ts:1923](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L1923)
 
 ## Type declaration
 
 | Name | Type | Defined in |
 | ------ | ------ | ------ |
-| <a id="permission"></a> `permission` | `string` | [packages/sdk/src/client/types.gen.ts:1658](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L1658) |
+| <a id="permission"></a> `permission` | `string` | [packages/sdk/src/client/types.gen.ts:1924](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L1924) |

@@ -8,10 +8,10 @@
 type EventProfiles = object;
 ```
 
-Defined in: [packages/sdk/src/client/types.gen.ts:548](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L548)
+Defined in: [packages/sdk/src/client/types.gen.ts:690](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L690)
 
 ## Type declaration
 
 | Name | Type | Defined in |
 | ------ | ------ | ------ |
-| <a id="artists"></a> `artists` | `unknown`[] | [packages/sdk/src/client/types.gen.ts:549](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L549) |
+| <a id="artists"></a> `artists` | `unknown`[] | [packages/sdk/src/client/types.gen.ts:691](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L691) |

@@ -8,12 +8,12 @@
 type UpdateSiteData = object;
 ```
 
-Defined in: [packages/sdk/src/client/types.gen.ts:4592](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L4592)
+Defined in: [packages/sdk/src/client/types.gen.ts:5280](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L5280)
 
 ## Type declaration
 
 | Name | Type | Defined in |
 | ------ | ------ | ------ |
-| <a id="body"></a> `body`? | [`UpdateSiteInput`](UpdateSiteInput.md) | [packages/sdk/src/client/types.gen.ts:4593](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L4593) |
-| <a id="path"></a> `path` | `object` | [packages/sdk/src/client/types.gen.ts:4594](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L4594) |
-| `path.siteKey` | `string` | [packages/sdk/src/client/types.gen.ts:4595](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L4595) |
+| <a id="body"></a> `body`? | [`UpdateSiteInput`](UpdateSiteInput.md) | [packages/sdk/src/client/types.gen.ts:5281](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L5281) |
+| <a id="path"></a> `path` | `object` | [packages/sdk/src/client/types.gen.ts:5282](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L5282) |
+| `path.siteKey` | `string` | [packages/sdk/src/client/types.gen.ts:5283](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L5283) |

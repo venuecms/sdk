@@ -8,22 +8,22 @@
 type GetNewsData = object;
 ```
 
-Defined in: [packages/sdk/dist/index.d.mts:1590](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L1590)
+Defined in: [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:1914](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L1914)
 
 ## Type declaration
 
 | Name | Type | Defined in |
 | ------ | ------ | ------ |
-| <a id="path"></a> `path` | `object` | [packages/sdk/dist/index.d.mts:1591](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L1591) |
-| `path.siteKey` | `string` | [packages/sdk/dist/index.d.mts:1592](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L1592) |
-| <a id="query"></a> `query`? | `object` | [packages/sdk/dist/index.d.mts:1594](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L1594) |
-| `query.dir`? | `"asc"` \| `"desc"` | [packages/sdk/dist/index.d.mts:1595](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L1595) |
-| `query.featured`? | `boolean` | [packages/sdk/dist/index.d.mts:1596](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L1596) |
-| `query.gt`? | `number` \| `null` | [packages/sdk/dist/index.d.mts:1597](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L1597) |
-| `query.limit`? | `number` \| `null` | [packages/sdk/dist/index.d.mts:1598](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L1598) |
-| `query.lt`? | `number` \| `null` | [packages/sdk/dist/index.d.mts:1599](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L1599) |
-| `query.orderBy`? | `string` | [packages/sdk/dist/index.d.mts:1600](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L1600) |
-| `query.page`? | `number` \| `null` | [packages/sdk/dist/index.d.mts:1601](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L1601) |
-| `query.query`? | `string` \| `null` | [packages/sdk/dist/index.d.mts:1602](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L1602) |
-| `query.tags`? | `string` \| `string`[] | [packages/sdk/dist/index.d.mts:1603](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L1603) |
-| `query.upcoming`? | `boolean` | [packages/sdk/dist/index.d.mts:1604](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L1604) |
+| <a id="path"></a> `path` | `object` | [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:1915](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L1915) |
+| `path.siteKey` | `string` | [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:1916](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L1916) |
+| <a id="query"></a> `query`? | `object` | [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:1918](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L1918) |
+| `query.dir`? | `"asc"` \| `"desc"` | [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:1919](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L1919) |
+| `query.featured`? | `boolean` | [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:1920](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L1920) |
+| `query.gt`? | `number` \| `null` | [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:1921](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L1921) |
+| `query.limit`? | `number` \| `null` | [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:1922](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L1922) |
+| `query.lt`? | `number` \| `null` | [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:1923](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L1923) |
+| `query.orderBy`? | `string` | [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:1924](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L1924) |
+| `query.page`? | `number` \| `null` | [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:1925](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L1925) |
+| `query.query`? | `string` \| `null` | [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:1926](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L1926) |
+| `query.tags`? | `string` \| `string`[] | [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:1927](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L1927) |
+| `query.upcoming`? | `boolean` | [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:1928](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L1928) |

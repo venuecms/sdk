@@ -8,13 +8,13 @@
 type MediaItemUpload = object;
 ```
 
-Defined in: [packages/sdk/src/client/types.gen.ts:794](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L794)
+Defined in: [packages/sdk/src/client/types.gen.ts:1009](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L1009)
 
 ## Type declaration
 
 | Name | Type | Defined in |
 | ------ | ------ | ------ |
-| <a id="filename"></a> `fileName`? | `string` | [packages/sdk/src/client/types.gen.ts:795](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L795) |
-| <a id="ismainimage"></a> `isMainImage`? | `boolean` | [packages/sdk/src/client/types.gen.ts:798](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L798) |
-| <a id="mimetype"></a> `mimeType`? | `string` | [packages/sdk/src/client/types.gen.ts:796](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L796) |
-| <a id="size"></a> `size`? | `number` | [packages/sdk/src/client/types.gen.ts:797](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L797) |
+| <a id="filename"></a> `fileName`? | `string` | [packages/sdk/src/client/types.gen.ts:1010](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L1010) |
+| <a id="ismainimage"></a> `isMainImage`? | `boolean` | [packages/sdk/src/client/types.gen.ts:1013](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L1013) |
+| <a id="mimetype"></a> `mimeType`? | `string` | [packages/sdk/src/client/types.gen.ts:1011](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L1011) |
+| <a id="size"></a> `size`? | `number` | [packages/sdk/src/client/types.gen.ts:1012](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L1012) |

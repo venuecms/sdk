@@ -8,13 +8,13 @@
 type RemoveImageFromProductData = object;
 ```
 
-Defined in: [packages/sdk/src/client/types.gen.ts:4184](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L4184)
+Defined in: [packages/sdk/src/client/types.gen.ts:4848](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L4848)
 
 ## Type declaration
 
 | Name | Type | Defined in |
 | ------ | ------ | ------ |
-| <a id="body"></a> `body`? | [`RemoveProductImageInput`](RemoveProductImageInput.md) | [packages/sdk/src/client/types.gen.ts:4185](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L4185) |
-| <a id="path"></a> `path` | `object` | [packages/sdk/src/client/types.gen.ts:4186](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L4186) |
-| `path.productId` | `string` | [packages/sdk/src/client/types.gen.ts:4187](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L4187) |
-| `path.siteKey` | `string` | [packages/sdk/src/client/types.gen.ts:4188](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L4188) |
+| <a id="body"></a> `body`? | [`RemoveProductImageInput`](RemoveProductImageInput.md) | [packages/sdk/src/client/types.gen.ts:4849](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L4849) |
+| <a id="path"></a> `path` | `object` | [packages/sdk/src/client/types.gen.ts:4850](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L4850) |
+| `path.productId` | `string` | [packages/sdk/src/client/types.gen.ts:4851](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L4851) |
+| `path.siteKey` | `string` | [packages/sdk/src/client/types.gen.ts:4852](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L4852) |

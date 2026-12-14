@@ -8,10 +8,10 @@
 type AddParentToPageInput = object;
 ```
 
-Defined in: [packages/sdk/dist/index.d.mts:79](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L79)
+Defined in: [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:82](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L82)
 
 ## Type declaration
 
 | Name | Type | Defined in |
 | ------ | ------ | ------ |
-| <a id="parentid"></a> `parentId` | `string` | [packages/sdk/dist/index.d.mts:80](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L80) |
+| <a id="parentid"></a> `parentId` | `string` | [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:83](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L83) |

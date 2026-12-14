@@ -8,4 +8,4 @@
 type GetProfileResponse = Profile;
 ```
 
-Defined in: [packages/sdk/dist/index.d.mts:1700](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L1700)
+Defined in: [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:2024](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L2024)

@@ -8,13 +8,13 @@
 type RemoveImageFromPageData = object;
 ```
 
-Defined in: [packages/sdk/dist/index.d.mts:2579](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L2579)
+Defined in: [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:3125](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L3125)
 
 ## Type declaration
 
 | Name | Type | Defined in |
 | ------ | ------ | ------ |
-| <a id="body"></a> `body`? | [`RemovePageImageInput`](RemovePageImageInput.md) | [packages/sdk/dist/index.d.mts:2580](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L2580) |
-| <a id="path"></a> `path` | `object` | [packages/sdk/dist/index.d.mts:2581](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L2581) |
-| `path.pageId` | `string` | [packages/sdk/dist/index.d.mts:2582](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L2582) |
-| `path.siteKey` | `string` | [packages/sdk/dist/index.d.mts:2583](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L2583) |
+| <a id="body"></a> `body`? | [`RemovePageImageInput`](RemovePageImageInput.md) | [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:3126](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L3126) |
+| <a id="path"></a> `path` | `object` | [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:3127](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L3127) |
+| `path.pageId` | `string` | [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:3128](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L3128) |
+| `path.siteKey` | `string` | [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:3129](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L3129) |

@@ -8,10 +8,10 @@
 type ReorderProductInput = object;
 ```
 
-Defined in: [packages/sdk/dist/index.d.mts:995](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L995)
+Defined in: [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:1203](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L1203)
 
 ## Type declaration
 
 | Name | Type | Defined in |
 | ------ | ------ | ------ |
-| <a id="upperneighbor"></a> `upperNeighbor` | `string` \| `null` | [packages/sdk/dist/index.d.mts:996](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L996) |
+| <a id="upperneighbor"></a> `upperNeighbor` | `string` \| `null` | [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:1204](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L1204) |

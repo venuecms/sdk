@@ -8,11 +8,11 @@
 type GoogleOauthDisconnectData = object;
 ```
 
-Defined in: [packages/sdk/src/client/types.gen.ts:4513](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L4513)
+Defined in: [packages/sdk/src/client/types.gen.ts:5201](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L5201)
 
 ## Type declaration
 
 | Name | Type | Defined in |
 | ------ | ------ | ------ |
-| <a id="path"></a> `path` | `object` | [packages/sdk/src/client/types.gen.ts:4514](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L4514) |
-| `path.siteKey` | `string` | [packages/sdk/src/client/types.gen.ts:4515](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L4515) |
+| <a id="path"></a> `path` | `object` | [packages/sdk/src/client/types.gen.ts:5202](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L5202) |
+| `path.siteKey` | `string` | [packages/sdk/src/client/types.gen.ts:5203](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L5203) |

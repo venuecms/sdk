@@ -8,10 +8,10 @@
 type UpdateProfileOrderOnPageInput = object;
 ```
 
-Defined in: [packages/sdk/src/client/types.gen.ts:1606](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L1606)
+Defined in: [packages/sdk/src/client/types.gen.ts:1871](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L1871)
 
 ## Type declaration
 
 | Name | Type | Defined in |
 | ------ | ------ | ------ |
-| <a id="upperneighbor"></a> `upperNeighbor` | `string` \| `null` | [packages/sdk/src/client/types.gen.ts:1607](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L1607) |
+| <a id="upperneighbor"></a> `upperNeighbor` | `string` \| `null` | [packages/sdk/src/client/types.gen.ts:1872](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L1872) |

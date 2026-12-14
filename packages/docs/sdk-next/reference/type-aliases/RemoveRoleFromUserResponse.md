@@ -8,11 +8,11 @@
 type RemoveRoleFromUserResponse = object;
 ```
 
-Defined in: [packages/sdk/dist/index.d.mts:3553](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L3553)
+Defined in: [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:4118](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L4118)
 
 ## Type declaration
 
 | Name | Type | Defined in |
 | ------ | ------ | ------ |
-| <a id="ok"></a> `ok` | `boolean` | [packages/sdk/dist/index.d.mts:3554](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L3554) |
-| <a id="updatedat"></a> `updatedAt` | `string` | [packages/sdk/dist/index.d.mts:3555](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L3555) |
+| <a id="ok"></a> `ok` | `boolean` | [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:4119](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L4119) |
+| <a id="updatedat"></a> `updatedAt` | `string` | [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:4120](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L4120) |

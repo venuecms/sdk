@@ -8,12 +8,12 @@
 type MediaShare = object;
 ```
 
-Defined in: [packages/sdk/src/client/types.gen.ts:805](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L805)
+Defined in: [packages/sdk/src/client/types.gen.ts:1020](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L1020)
 
 ## Type declaration
 
 | Name | Type | Defined in |
 | ------ | ------ | ------ |
-| <a id="embedhtml"></a> `embedHtml` | `string` | [packages/sdk/src/client/types.gen.ts:807](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L807) |
-| <a id="kind"></a> `kind` | `"video"` \| `"audio"` \| `"image"` \| `"file"` | [packages/sdk/src/client/types.gen.ts:808](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L808) |
-| <a id="url"></a> `url` | `string` | [packages/sdk/src/client/types.gen.ts:806](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L806) |
+| <a id="embedhtml"></a> `embedHtml` | `string` | [packages/sdk/src/client/types.gen.ts:1022](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L1022) |
+| <a id="kind"></a> `kind` | `"video"` \| `"audio"` \| `"image"` \| `"file"` | [packages/sdk/src/client/types.gen.ts:1023](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L1023) |
+| <a id="url"></a> `url` | `string` | [packages/sdk/src/client/types.gen.ts:1021](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L1021) |

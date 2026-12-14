@@ -12,7 +12,8 @@ type type =
   | "EVENTLIST"
   | "PROFILELIST"
   | "PRODUCTLIST"
+  | "EMAIL"
   | "LINK";
 ```
 
-Defined in: [packages/sdk/dist/index.d.mts:236](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L236)
+Defined in: [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:252](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L252)

@@ -8,16 +8,16 @@
 type UpdateTicketInput = object;
 ```
 
-Defined in: [packages/sdk/dist/index.d.mts:1390](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L1390)
+Defined in: [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:1619](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L1619)
 
 ## Type declaration
 
 | Name | Type | Defined in |
 | ------ | ------ | ------ |
-| <a id="currency"></a> `currency`? | `string` \| `null` | [packages/sdk/dist/index.d.mts:1394](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L1394) |
-| <a id="description"></a> `description`? | `string` \| `null` | [packages/sdk/dist/index.d.mts:1392](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L1392) |
-| <a id="externallink"></a> `externalLink`? | `string` \| `null` | [packages/sdk/dist/index.d.mts:1395](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L1395) |
-| <a id="localizedcontent"></a> `localizedContent`? | `object`[] | [packages/sdk/dist/index.d.mts:1396](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L1396) |
-| <a id="name"></a> `name`? | `string` | [packages/sdk/dist/index.d.mts:1391](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L1391) |
-| <a id="price"></a> `price`? | `number` | [packages/sdk/dist/index.d.mts:1393](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L1393) |
-| <a id="roleids"></a> `roleIds`? | `string`[] | [packages/sdk/dist/index.d.mts:1401](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L1401) |
+| <a id="currency"></a> `currency`? | `string` \| `null` | [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:1623](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L1623) |
+| <a id="description"></a> `description`? | `string` \| `null` | [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:1621](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L1621) |
+| <a id="externallink"></a> `externalLink`? | `string` \| `null` | [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:1624](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L1624) |
+| <a id="localizedcontent"></a> `localizedContent`? | `object`[] | [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:1625](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L1625) |
+| <a id="name"></a> `name`? | `string` | [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:1620](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L1620) |
+| <a id="price"></a> `price`? | `number` | [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:1622](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L1622) |
+| <a id="roleids"></a> `roleIds`? | `string`[] | [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:1630](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L1630) |

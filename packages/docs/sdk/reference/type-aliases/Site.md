@@ -8,17 +8,17 @@
 type Site = object;
 ```
 
-Defined in: [packages/sdk/src/client/types.gen.ts:1300](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L1300)
+Defined in: [packages/sdk/src/client/types.gen.ts:1546](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L1546)
 
 ## Type declaration
 
 | Name | Type | Defined in |
 | ------ | ------ | ------ |
-| <a id="defaultlocale"></a> `defaultLocale`? | `string` \| `null` | [packages/sdk/src/client/types.gen.ts:1304](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L1304) |
-| <a id="description"></a> `description`? | `string` \| `null` | [packages/sdk/src/client/types.gen.ts:1303](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L1303) |
-| <a id="id"></a> `id` | `string` | [packages/sdk/src/client/types.gen.ts:1301](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L1301) |
-| <a id="image"></a> `image`? | [`MediaItem`](MediaItem.md) | [packages/sdk/src/client/types.gen.ts:1306](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L1306) |
-| <a id="name"></a> `name`? | `string` \| `null` | [packages/sdk/src/client/types.gen.ts:1302](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L1302) |
-| <a id="settings"></a> `settings` | [`SiteSettings`](SiteSettings.md) | [packages/sdk/src/client/types.gen.ts:1307](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L1307) |
-| <a id="timezone"></a> `timeZone`? | `string` \| `null` | [packages/sdk/src/client/types.gen.ts:1305](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L1305) |
-| <a id="websites"></a> `webSites`? | [`WebSite`](WebSite-1.md)[] | [packages/sdk/src/client/types.gen.ts:1308](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L1308) |
+| <a id="defaultlocale"></a> `defaultLocale`? | `string` \| `null` | [packages/sdk/src/client/types.gen.ts:1550](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L1550) |
+| <a id="description"></a> `description`? | `string` \| `null` | [packages/sdk/src/client/types.gen.ts:1549](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L1549) |
+| <a id="id"></a> `id` | `string` | [packages/sdk/src/client/types.gen.ts:1547](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L1547) |
+| <a id="image"></a> `image`? | [`MediaItem`](MediaItem.md) | [packages/sdk/src/client/types.gen.ts:1552](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L1552) |
+| <a id="name"></a> `name`? | `string` \| `null` | [packages/sdk/src/client/types.gen.ts:1548](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L1548) |
+| <a id="settings"></a> `settings` | [`SiteSettings`](SiteSettings.md) | [packages/sdk/src/client/types.gen.ts:1553](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L1553) |
+| <a id="timezone"></a> `timeZone`? | `string` \| `null` | [packages/sdk/src/client/types.gen.ts:1551](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L1551) |
+| <a id="websites"></a> `webSites`? | [`WebSite`](WebSite-1.md)[] | [packages/sdk/src/client/types.gen.ts:1554](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L1554) |

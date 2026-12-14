@@ -8,4 +8,4 @@
 type RemoveNoteOnLocationResponse = Ok;
 ```
 
-Defined in: [packages/sdk/src/client/types.gen.ts:3955](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L3955)
+Defined in: [packages/sdk/src/client/types.gen.ts:4619](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L4619)

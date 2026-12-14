@@ -8,11 +8,11 @@
 type PagesListResponse = object;
 ```
 
-Defined in: [packages/sdk/src/client/types.gen.ts:959](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L959)
+Defined in: [packages/sdk/src/client/types.gen.ts:1174](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L1174)
 
 ## Type declaration
 
 | Name | Type | Defined in |
 | ------ | ------ | ------ |
-| <a id="count"></a> `count` | `number` | [packages/sdk/src/client/types.gen.ts:964](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L964) |
-| <a id="records"></a> `records` | [`Page`](Page.md) & `object`[] | [packages/sdk/src/client/types.gen.ts:960](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L960) |
+| <a id="count"></a> `count` | `number` | [packages/sdk/src/client/types.gen.ts:1179](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L1179) |
+| <a id="records"></a> `records` | [`Page`](Page.md) & `object`[] | [packages/sdk/src/client/types.gen.ts:1175](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L1175) |

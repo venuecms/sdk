@@ -8,10 +8,10 @@
 type DeleteResponse = object;
 ```
 
-Defined in: [packages/sdk/src/client/types.gen.ts:349](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L349)
+Defined in: [packages/sdk/src/client/types.gen.ts:371](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L371)
 
 ## Type declaration
 
 | Name | Type | Defined in |
 | ------ | ------ | ------ |
-| <a id="ok"></a> `ok` | `boolean` | [packages/sdk/src/client/types.gen.ts:350](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L350) |
+| <a id="ok"></a> `ok` | `boolean` | [packages/sdk/src/client/types.gen.ts:372](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L372) |

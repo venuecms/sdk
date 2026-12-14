@@ -8,10 +8,10 @@
 type AttachLocationToEventInput = object;
 ```
 
-Defined in: [packages/sdk/src/client/types.gen.ts:183](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L183)
+Defined in: [packages/sdk/src/client/types.gen.ts:193](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L193)
 
 ## Type declaration
 
 | Name | Type | Defined in |
 | ------ | ------ | ------ |
-| <a id="locationid"></a> `locationId` | `string` | [packages/sdk/src/client/types.gen.ts:184](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L184) |
+| <a id="locationid"></a> `locationId` | `string` | [packages/sdk/src/client/types.gen.ts:194](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L194) |

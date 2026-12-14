@@ -8,10 +8,10 @@
 type TicketRecordResponse = object;
 ```
 
-Defined in: [packages/sdk/src/client/types.gen.ts:1462](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L1462)
+Defined in: [packages/sdk/src/client/types.gen.ts:1713](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L1713)
 
 ## Type declaration
 
 | Name | Type | Defined in |
 | ------ | ------ | ------ |
-| <a id="records"></a> `records` | [`Ticket`](Ticket.md) | [packages/sdk/src/client/types.gen.ts:1463](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L1463) |
+| <a id="records"></a> `records` | [`Ticket`](Ticket.md) | [packages/sdk/src/client/types.gen.ts:1714](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L1714) |

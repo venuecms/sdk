@@ -8,12 +8,12 @@
 type RemoveProfileData = object;
 ```
 
-Defined in: [packages/sdk/src/client/types.gen.ts:3260](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L3260)
+Defined in: [packages/sdk/src/client/types.gen.ts:3923](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L3923)
 
 ## Type declaration
 
 | Name | Type | Defined in |
 | ------ | ------ | ------ |
-| <a id="path"></a> `path` | `object` | [packages/sdk/src/client/types.gen.ts:3261](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L3261) |
-| `path.profileId` | `string` | [packages/sdk/src/client/types.gen.ts:3262](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L3262) |
-| `path.siteKey` | `string` | [packages/sdk/src/client/types.gen.ts:3263](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L3263) |
+| <a id="path"></a> `path` | `object` | [packages/sdk/src/client/types.gen.ts:3924](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L3924) |
+| `path.profileId` | `string` | [packages/sdk/src/client/types.gen.ts:3925](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L3925) |
+| `path.siteKey` | `string` | [packages/sdk/src/client/types.gen.ts:3926](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L3926) |

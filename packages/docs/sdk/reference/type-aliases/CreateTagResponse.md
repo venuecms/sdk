@@ -8,12 +8,13 @@
 type CreateTagResponse = Tag & object;
 ```
 
-Defined in: [packages/sdk/src/client/types.gen.ts:3520](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L3520)
+Defined in: [packages/sdk/src/client/types.gen.ts:4183](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L4183)
 
 ## Type declaration
 
 | Name | Type | Defined in |
 | ------ | ------ | ------ |
-| `id` | `string` | [packages/sdk/src/client/types.gen.ts:3521](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L3521) |
-| `siteId` | `string` | [packages/sdk/src/client/types.gen.ts:3523](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L3523) |
-| `title` | `string` | [packages/sdk/src/client/types.gen.ts:3522](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L3522) |
+| `id` | `string` | [packages/sdk/src/client/types.gen.ts:4184](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L4184) |
+| `internal` | `boolean` | [packages/sdk/src/client/types.gen.ts:4187](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L4187) |
+| `siteId` | `string` | [packages/sdk/src/client/types.gen.ts:4186](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L4186) |
+| `title` | `string` | [packages/sdk/src/client/types.gen.ts:4185](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L4185) |

@@ -8,10 +8,10 @@
 type UpdateUserOnProfileInput = object;
 ```
 
-Defined in: [packages/sdk/dist/index.d.mts:1415](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L1415)
+Defined in: [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:1644](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L1644)
 
 ## Type declaration
 
 | Name | Type | Defined in |
 | ------ | ------ | ------ |
-| <a id="permission"></a> `permission` | `string` | [packages/sdk/dist/index.d.mts:1416](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L1416) |
+| <a id="permission"></a> `permission` | `string` | [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:1645](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L1645) |

@@ -8,13 +8,13 @@
 type AddLogoToWebsiteData = object;
 ```
 
-Defined in: [packages/sdk/src/client/types.gen.ts:4694](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L4694)
+Defined in: [packages/sdk/src/client/types.gen.ts:5421](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L5421)
 
 ## Type declaration
 
 | Name | Type | Defined in |
 | ------ | ------ | ------ |
-| <a id="body"></a> `body`? | [`WebsiteLogoMediaItemUpload`](WebsiteLogoMediaItemUpload.md) | [packages/sdk/src/client/types.gen.ts:4695](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L4695) |
-| <a id="path"></a> `path` | `object` | [packages/sdk/src/client/types.gen.ts:4696](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L4696) |
-| `path.siteKey` | `string` | [packages/sdk/src/client/types.gen.ts:4697](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L4697) |
-| `path.websiteId` | `string` | [packages/sdk/src/client/types.gen.ts:4698](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L4698) |
+| <a id="body"></a> `body`? | [`WebsiteLogoMediaItemUpload`](WebsiteLogoMediaItemUpload.md) | [packages/sdk/src/client/types.gen.ts:5422](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L5422) |
+| <a id="path"></a> `path` | `object` | [packages/sdk/src/client/types.gen.ts:5423](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L5423) |
+| `path.siteKey` | `string` | [packages/sdk/src/client/types.gen.ts:5424](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L5424) |
+| `path.websiteId` | `string` | [packages/sdk/src/client/types.gen.ts:5425](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L5425) |

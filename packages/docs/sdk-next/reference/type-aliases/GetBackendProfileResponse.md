@@ -8,11 +8,11 @@
 type GetBackendProfileResponse = Profile & object;
 ```
 
-Defined in: [packages/sdk/dist/index.d.mts:2663](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L2663)
+Defined in: [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:3209](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L3209)
 
 ## Type declaration
 
 | Name | Type | Defined in |
 | ------ | ------ | ------ |
-| `id` | `string` | [packages/sdk/dist/index.d.mts:2664](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L2664) |
-| `siteId` | `string` | [packages/sdk/dist/index.d.mts:2665](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L2665) |
+| `id` | `string` | [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:3210](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L3210) |
+| `siteId` | `string` | [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:3211](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L3211) |

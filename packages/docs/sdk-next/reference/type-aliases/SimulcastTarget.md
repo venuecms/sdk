@@ -8,17 +8,17 @@
 type SimulcastTarget = object;
 ```
 
-Defined in: [packages/sdk/dist/index.d.mts:1100](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L1100)
+Defined in: [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:1311](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L1311)
 
 ## Type declaration
 
 | Name | Type | Defined in |
 | ------ | ------ | ------ |
-| <a id="createdat"></a> `createdAt` | `string` | [packages/sdk/dist/index.d.mts:1107](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L1107) |
-| <a id="ephemeral"></a> `ephemeral` | `boolean` | [packages/sdk/dist/index.d.mts:1105](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L1105) |
-| <a id="id"></a> `id` | `string` | [packages/sdk/dist/index.d.mts:1101](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L1101) |
-| <a id="label"></a> `label` | `string` | [packages/sdk/dist/index.d.mts:1103](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L1103) |
-| <a id="mediaitemid"></a> `mediaItemId` | `string` | [packages/sdk/dist/index.d.mts:1102](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L1102) |
-| <a id="muxsimulcasttargetid"></a> `muxSimulcastTargetId` | `string` \| `null` | [packages/sdk/dist/index.d.mts:1106](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L1106) |
-| <a id="rtmpurl"></a> `rtmpUrl` | `string` | [packages/sdk/dist/index.d.mts:1104](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L1104) |
-| <a id="updatedat"></a> `updatedAt` | `string` | [packages/sdk/dist/index.d.mts:1108](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L1108) |
+| <a id="createdat"></a> `createdAt` | `string` | [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:1318](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L1318) |
+| <a id="ephemeral"></a> `ephemeral` | `boolean` | [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:1316](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L1316) |
+| <a id="id"></a> `id` | `string` | [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:1312](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L1312) |
+| <a id="label"></a> `label` | `string` | [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:1314](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L1314) |
+| <a id="mediaitemid"></a> `mediaItemId` | `string` | [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:1313](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L1313) |
+| <a id="muxsimulcasttargetid"></a> `muxSimulcastTargetId` | `string` \| `null` | [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:1317](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L1317) |
+| <a id="rtmpurl"></a> `rtmpUrl` | `string` | [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:1315](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L1315) |
+| <a id="updatedat"></a> `updatedAt` | `string` | [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:1319](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L1319) |

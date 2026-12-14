@@ -8,13 +8,13 @@
 type UpdateUserData = object;
 ```
 
-Defined in: [packages/sdk/src/client/types.gen.ts:4304](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L4304)
+Defined in: [packages/sdk/src/client/types.gen.ts:4968](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L4968)
 
 ## Type declaration
 
 | Name | Type | Defined in |
 | ------ | ------ | ------ |
-| <a id="body"></a> `body`? | [`UpdateUserInput`](UpdateUserInput.md) | [packages/sdk/src/client/types.gen.ts:4305](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L4305) |
-| <a id="path"></a> `path` | `object` | [packages/sdk/src/client/types.gen.ts:4306](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L4306) |
-| `path.siteKey` | `string` | [packages/sdk/src/client/types.gen.ts:4307](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L4307) |
-| `path.userId` | `string` | [packages/sdk/src/client/types.gen.ts:4308](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L4308) |
+| <a id="body"></a> `body`? | [`UpdateUserInput`](UpdateUserInput.md) | [packages/sdk/src/client/types.gen.ts:4969](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L4969) |
+| <a id="path"></a> `path` | `object` | [packages/sdk/src/client/types.gen.ts:4970](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L4970) |
+| `path.siteKey` | `string` | [packages/sdk/src/client/types.gen.ts:4971](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L4971) |
+| `path.userId` | `string` | [packages/sdk/src/client/types.gen.ts:4972](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L4972) |

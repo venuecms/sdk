@@ -8,14 +8,14 @@
 type UpdateNoteOrderOnProfileData = object;
 ```
 
-Defined in: [packages/sdk/dist/index.d.mts:2834](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L2834)
+Defined in: [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:3380](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L3380)
 
 ## Type declaration
 
 | Name | Type | Defined in |
 | ------ | ------ | ------ |
-| <a id="body"></a> `body`? | [`UpdateNoteOrderInput`](UpdateNoteOrderInput.md) | [packages/sdk/dist/index.d.mts:2835](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L2835) |
-| <a id="path"></a> `path` | `object` | [packages/sdk/dist/index.d.mts:2836](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L2836) |
-| `path.noteId` | `string` | [packages/sdk/dist/index.d.mts:2837](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L2837) |
-| `path.profileId` | `string` | [packages/sdk/dist/index.d.mts:2838](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L2838) |
-| `path.siteKey` | `string` | [packages/sdk/dist/index.d.mts:2839](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L2839) |
+| <a id="body"></a> `body`? | [`UpdateNoteOrderInput`](UpdateNoteOrderInput.md) | [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:3381](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L3381) |
+| <a id="path"></a> `path` | `object` | [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:3382](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L3382) |
+| `path.noteId` | `string` | [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:3383](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L3383) |
+| `path.profileId` | `string` | [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:3384](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L3384) |
+| `path.siteKey` | `string` | [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:3385](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L3385) |

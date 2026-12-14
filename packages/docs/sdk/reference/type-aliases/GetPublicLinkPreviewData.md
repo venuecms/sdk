@@ -8,13 +8,13 @@
 type GetPublicLinkPreviewData = object;
 ```
 
-Defined in: [packages/sdk/src/client/types.gen.ts:2154](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L2154)
+Defined in: [packages/sdk/src/client/types.gen.ts:2532](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L2532)
 
 ## Type declaration
 
 | Name | Type | Defined in |
 | ------ | ------ | ------ |
-| <a id="path"></a> `path` | `object` | [packages/sdk/src/client/types.gen.ts:2155](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L2155) |
-| `path.siteKey` | `string` | [packages/sdk/src/client/types.gen.ts:2156](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L2156) |
-| <a id="query"></a> `query` | `object` | [packages/sdk/src/client/types.gen.ts:2158](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L2158) |
-| `query.url` | `string` | [packages/sdk/src/client/types.gen.ts:2159](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L2159) |
+| <a id="path"></a> `path` | `object` | [packages/sdk/src/client/types.gen.ts:2533](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L2533) |
+| `path.siteKey` | `string` | [packages/sdk/src/client/types.gen.ts:2534](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L2534) |
+| <a id="query"></a> `query` | `object` | [packages/sdk/src/client/types.gen.ts:2536](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L2536) |
+| `query.url` | `string` | [packages/sdk/src/client/types.gen.ts:2537](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L2537) |

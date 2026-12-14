@@ -8,13 +8,13 @@
 type RemoveRoleFromPageData = object;
 ```
 
-Defined in: [packages/sdk/src/client/types.gen.ts:3026](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L3026)
+Defined in: [packages/sdk/src/client/types.gen.ts:3689](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L3689)
 
 ## Type declaration
 
 | Name | Type | Defined in |
 | ------ | ------ | ------ |
-| <a id="path"></a> `path` | `object` | [packages/sdk/src/client/types.gen.ts:3027](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L3027) |
-| `path.pageId` | `string` | [packages/sdk/src/client/types.gen.ts:3028](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L3028) |
-| `path.roleId` | `string` | [packages/sdk/src/client/types.gen.ts:3029](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L3029) |
-| `path.siteKey` | `string` | [packages/sdk/src/client/types.gen.ts:3030](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L3030) |
+| <a id="path"></a> `path` | `object` | [packages/sdk/src/client/types.gen.ts:3690](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L3690) |
+| `path.pageId` | `string` | [packages/sdk/src/client/types.gen.ts:3691](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L3691) |
+| `path.roleId` | `string` | [packages/sdk/src/client/types.gen.ts:3692](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L3692) |
+| `path.siteKey` | `string` | [packages/sdk/src/client/types.gen.ts:3693](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L3693) |

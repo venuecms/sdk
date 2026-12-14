@@ -8,11 +8,11 @@
 type ReorderMediaCollectionItemInput = object;
 ```
 
-Defined in: [packages/sdk/dist/index.d.mts:991](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L991)
+Defined in: [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:1199](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L1199)
 
 ## Type declaration
 
 | Name | Type | Defined in |
 | ------ | ------ | ------ |
-| <a id="mediaitemid"></a> `mediaItemId` | `string` | [packages/sdk/dist/index.d.mts:992](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L992) |
-| <a id="upperneighbor"></a> `upperNeighbor` | `string` \| `null` | [packages/sdk/dist/index.d.mts:993](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L993) |
+| <a id="mediaitemid"></a> `mediaItemId` | `string` | [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:1200](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L1200) |
+| <a id="upperneighbor"></a> `upperNeighbor` | `string` \| `null` | [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:1201](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L1201) |

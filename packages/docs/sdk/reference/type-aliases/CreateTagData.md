@@ -8,12 +8,12 @@
 type CreateTagData = object;
 ```
 
-Defined in: [packages/sdk/src/client/types.gen.ts:3513](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L3513)
+Defined in: [packages/sdk/src/client/types.gen.ts:4176](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L4176)
 
 ## Type declaration
 
 | Name | Type | Defined in |
 | ------ | ------ | ------ |
-| <a id="body"></a> `body`? | [`CreateTagInput`](CreateTagInput.md) | [packages/sdk/src/client/types.gen.ts:3514](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L3514) |
-| <a id="path"></a> `path` | `object` | [packages/sdk/src/client/types.gen.ts:3515](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L3515) |
-| `path.siteKey` | `string` | [packages/sdk/src/client/types.gen.ts:3516](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L3516) |
+| <a id="body"></a> `body`? | [`CreateTagInput`](CreateTagInput.md) | [packages/sdk/src/client/types.gen.ts:4177](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L4177) |
+| <a id="path"></a> `path` | `object` | [packages/sdk/src/client/types.gen.ts:4178](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L4178) |
+| `path.siteKey` | `string` | [packages/sdk/src/client/types.gen.ts:4179](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L4179) |

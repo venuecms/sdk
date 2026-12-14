@@ -16,7 +16,7 @@ function getEventDates(params): Promise<
 } & object>
 ```
 
-Defined in: [packages/sdk/dist/index.d.mts:4402](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L4402)
+Defined in: [packages/sdk/dist/index.d.mts:182](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/index.d.mts#L182)
 
 ## Parameters
 

@@ -8,12 +8,12 @@
 type RemoveLogoFromWebsiteData = object;
 ```
 
-Defined in: [packages/sdk/src/client/types.gen.ts:4706](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L4706)
+Defined in: [packages/sdk/src/client/types.gen.ts:5433](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L5433)
 
 ## Type declaration
 
 | Name | Type | Defined in |
 | ------ | ------ | ------ |
-| <a id="path"></a> `path` | `object` | [packages/sdk/src/client/types.gen.ts:4707](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L4707) |
-| `path.siteKey` | `string` | [packages/sdk/src/client/types.gen.ts:4708](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L4708) |
-| `path.websiteId` | `string` | [packages/sdk/src/client/types.gen.ts:4709](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L4709) |
+| <a id="path"></a> `path` | `object` | [packages/sdk/src/client/types.gen.ts:5434](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L5434) |
+| `path.siteKey` | `string` | [packages/sdk/src/client/types.gen.ts:5435](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L5435) |
+| `path.websiteId` | `string` | [packages/sdk/src/client/types.gen.ts:5436](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L5436) |

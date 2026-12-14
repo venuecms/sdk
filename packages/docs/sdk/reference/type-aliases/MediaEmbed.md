@@ -8,15 +8,15 @@
 type MediaEmbed = object;
 ```
 
-Defined in: [packages/sdk/src/client/types.gen.ts:754](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L754)
+Defined in: [packages/sdk/src/client/types.gen.ts:969](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L969)
 
 ## Type declaration
 
 | Name | Type | Defined in |
 | ------ | ------ | ------ |
-| <a id="aspectratio"></a> `aspectRatio`? | `number` | [packages/sdk/src/client/types.gen.ts:759](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L759) |
-| <a id="height"></a> `height`? | `number` | [packages/sdk/src/client/types.gen.ts:760](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L760) |
-| <a id="html"></a> `html` | `string` | [packages/sdk/src/client/types.gen.ts:755](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L755) |
-| <a id="kind"></a> `kind` | `"audio"` \| `"video"` | [packages/sdk/src/client/types.gen.ts:758](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L758) |
-| <a id="playbackid"></a> `playbackId` | `string` | [packages/sdk/src/client/types.gen.ts:757](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L757) |
-| <a id="src"></a> `src` | `string` | [packages/sdk/src/client/types.gen.ts:756](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L756) |
+| <a id="aspectratio"></a> `aspectRatio`? | `number` | [packages/sdk/src/client/types.gen.ts:974](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L974) |
+| <a id="height"></a> `height`? | `number` | [packages/sdk/src/client/types.gen.ts:975](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L975) |
+| <a id="html"></a> `html` | `string` | [packages/sdk/src/client/types.gen.ts:970](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L970) |
+| <a id="kind"></a> `kind` | `"audio"` \| `"video"` | [packages/sdk/src/client/types.gen.ts:973](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L973) |
+| <a id="playbackid"></a> `playbackId` | `string` | [packages/sdk/src/client/types.gen.ts:972](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L972) |
+| <a id="src"></a> `src` | `string` | [packages/sdk/src/client/types.gen.ts:971](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L971) |

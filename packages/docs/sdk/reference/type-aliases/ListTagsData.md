@@ -8,15 +8,15 @@
 type ListTagsData = object;
 ```
 
-Defined in: [packages/sdk/src/client/types.gen.ts:3498](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L3498)
+Defined in: [packages/sdk/src/client/types.gen.ts:4161](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L4161)
 
 ## Type declaration
 
 | Name | Type | Defined in |
 | ------ | ------ | ------ |
-| <a id="path"></a> `path` | `object` | [packages/sdk/src/client/types.gen.ts:3499](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L3499) |
-| `path.siteKey` | `string` | [packages/sdk/src/client/types.gen.ts:3500](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L3500) |
-| <a id="query"></a> `query`? | `object` | [packages/sdk/src/client/types.gen.ts:3502](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L3502) |
-| `query.limit`? | `number` \| `null` | [packages/sdk/src/client/types.gen.ts:3503](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L3503) |
-| `query.page`? | `number` \| `null` | [packages/sdk/src/client/types.gen.ts:3504](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L3504) |
-| `query.query`? | `string` | [packages/sdk/src/client/types.gen.ts:3505](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L3505) |
+| <a id="path"></a> `path` | `object` | [packages/sdk/src/client/types.gen.ts:4162](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L4162) |
+| `path.siteKey` | `string` | [packages/sdk/src/client/types.gen.ts:4163](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L4163) |
+| <a id="query"></a> `query`? | `object` | [packages/sdk/src/client/types.gen.ts:4165](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L4165) |
+| `query.limit`? | `number` \| `null` | [packages/sdk/src/client/types.gen.ts:4166](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L4166) |
+| `query.page`? | `number` \| `null` | [packages/sdk/src/client/types.gen.ts:4167](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L4167) |
+| `query.query`? | `string` | [packages/sdk/src/client/types.gen.ts:4168](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L4168) |

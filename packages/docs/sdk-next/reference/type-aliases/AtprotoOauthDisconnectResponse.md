@@ -8,10 +8,10 @@
 type AtprotoOauthDisconnectResponse = object;
 ```
 
-Defined in: [packages/sdk/dist/index.d.mts:118](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L118)
+Defined in: [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:124](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L124)
 
 ## Type declaration
 
 | Name | Type | Defined in |
 | ------ | ------ | ------ |
-| <a id="success"></a> `success` | `boolean` | [packages/sdk/dist/index.d.mts:119](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L119) |
+| <a id="success"></a> `success` | `boolean` | [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:125](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L125) |

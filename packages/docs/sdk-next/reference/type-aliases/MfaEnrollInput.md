@@ -8,10 +8,10 @@
 type MfaEnrollInput = object;
 ```
 
-Defined in: [packages/sdk/dist/index.d.mts:709](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L709)
+Defined in: [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:895](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L895)
 
 ## Type declaration
 
 | Name | Type | Defined in |
 | ------ | ------ | ------ |
-| <a id="friendlyname"></a> `friendlyName`? | `string` | [packages/sdk/dist/index.d.mts:710](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L710) |
+| <a id="friendlyname"></a> `friendlyName`? | `string` | [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:896](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L896) |

@@ -8,10 +8,10 @@
 type DeleteSimulcastTargetResponse = object;
 ```
 
-Defined in: [packages/sdk/src/client/types.gen.ts:4819](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L4819)
+Defined in: [packages/sdk/src/client/types.gen.ts:5546](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L5546)
 
 ## Type declaration
 
 | Name | Type | Defined in |
 | ------ | ------ | ------ |
-| <a id="success"></a> `success` | `boolean` | [packages/sdk/src/client/types.gen.ts:4820](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L4820) |
+| <a id="success"></a> `success` | `boolean` | [packages/sdk/src/client/types.gen.ts:5547](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L5547) |

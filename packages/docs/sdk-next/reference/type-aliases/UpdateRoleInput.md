@@ -8,12 +8,12 @@
 type UpdateRoleInput = object;
 ```
 
-Defined in: [packages/sdk/dist/index.d.mts:1379](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L1379)
+Defined in: [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:1607](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L1607)
 
 ## Type declaration
 
 | Name | Type | Defined in |
 | ------ | ------ | ------ |
-| <a id="access"></a> `access`? | [`RoleAccessInput`](RoleAccessInput.md) | [packages/sdk/dist/index.d.mts:1382](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L1382) |
-| <a id="description"></a> `description`? | `string` \| `null` | [packages/sdk/dist/index.d.mts:1381](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L1381) |
-| <a id="name"></a> `name`? | `string` | [packages/sdk/dist/index.d.mts:1380](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L1380) |
+| <a id="access"></a> `access`? | [`RoleAccessInput`](RoleAccessInput.md) | [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:1610](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L1610) |
+| <a id="description"></a> `description`? | `string` \| `null` | [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:1609](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L1609) |
+| <a id="name"></a> `name`? | `string` | [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:1608](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L1608) |

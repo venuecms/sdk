@@ -8,22 +8,22 @@
 type Email = object;
 ```
 
-Defined in: [packages/sdk/src/client/types.gen.ts:386](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L386)
+Defined in: [packages/sdk/src/client/types.gen.ts:408](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L408)
 
 ## Type declaration
 
 | Name | Type | Defined in |
 | ------ | ------ | ------ |
-| <a id="batch"></a> `batch` | \| \{ `id`: `string`; `name`: `string` \| `null`; \} \| `null` | [packages/sdk/src/client/types.gen.ts:399](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L399) |
-| <a id="batchid"></a> `batchId` | `string` | [packages/sdk/src/client/types.gen.ts:389](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L389) |
-| <a id="createdat"></a> `createdAt` | `string` | [packages/sdk/src/client/types.gen.ts:390](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L390) |
-| <a id="errormsg"></a> `errorMsg` | `string` \| `null` | [packages/sdk/src/client/types.gen.ts:398](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L398) |
-| <a id="from"></a> `from` | `string` \| `null` | [packages/sdk/src/client/types.gen.ts:392](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L392) |
-| <a id="id"></a> `id` | `string` | [packages/sdk/src/client/types.gen.ts:387](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L387) |
-| <a id="resendid"></a> `resendId` | `string` \| `null` | [packages/sdk/src/client/types.gen.ts:397](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L397) |
-| <a id="sentat"></a> `sentAt` | `string` \| `null` | [packages/sdk/src/client/types.gen.ts:396](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L396) |
-| <a id="siteid"></a> `siteId` | `string` | [packages/sdk/src/client/types.gen.ts:388](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L388) |
-| <a id="status"></a> `status` | `"PENDING"` \| `"SENT"` \| `"DELIVERED"` \| `"BOUNCED"` \| `"FAILED"` | [packages/sdk/src/client/types.gen.ts:395](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L395) |
-| <a id="subject"></a> `subject` | `string` \| `null` | [packages/sdk/src/client/types.gen.ts:393](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L393) |
-| <a id="templatekey"></a> `templateKey` | `string` \| `null` | [packages/sdk/src/client/types.gen.ts:394](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L394) |
-| <a id="to"></a> `to` | `string` | [packages/sdk/src/client/types.gen.ts:391](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L391) |
+| <a id="batch"></a> `batch` | \| \{ `id`: `string`; `name`: `string` \| `null`; \} \| `null` | [packages/sdk/src/client/types.gen.ts:421](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L421) |
+| <a id="batchid"></a> `batchId` | `string` | [packages/sdk/src/client/types.gen.ts:411](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L411) |
+| <a id="createdat"></a> `createdAt` | `string` | [packages/sdk/src/client/types.gen.ts:412](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L412) |
+| <a id="errormsg"></a> `errorMsg` | `string` \| `null` | [packages/sdk/src/client/types.gen.ts:420](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L420) |
+| <a id="from"></a> `from` | `string` \| `null` | [packages/sdk/src/client/types.gen.ts:414](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L414) |
+| <a id="id"></a> `id` | `string` | [packages/sdk/src/client/types.gen.ts:409](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L409) |
+| <a id="resendid"></a> `resendId` | `string` \| `null` | [packages/sdk/src/client/types.gen.ts:419](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L419) |
+| <a id="sentat"></a> `sentAt` | `string` \| `null` | [packages/sdk/src/client/types.gen.ts:418](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L418) |
+| <a id="siteid"></a> `siteId` | `string` | [packages/sdk/src/client/types.gen.ts:410](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L410) |
+| <a id="status"></a> `status` | `"PENDING"` \| `"SENT"` \| `"DELIVERED"` \| `"BOUNCED"` \| `"FAILED"` | [packages/sdk/src/client/types.gen.ts:417](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L417) |
+| <a id="subject"></a> `subject` | `string` \| `null` | [packages/sdk/src/client/types.gen.ts:415](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L415) |
+| <a id="templatekey"></a> `templateKey` | `string` \| `null` | [packages/sdk/src/client/types.gen.ts:416](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L416) |
+| <a id="to"></a> `to` | `string` | [packages/sdk/src/client/types.gen.ts:413](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L413) |

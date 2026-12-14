@@ -8,12 +8,12 @@
 type AtprotoOauthStartData = object;
 ```
 
-Defined in: [packages/sdk/dist/index.d.mts:3568](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L3568)
+Defined in: [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:4133](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L4133)
 
 ## Type declaration
 
 | Name | Type | Defined in |
 | ------ | ------ | ------ |
-| <a id="body"></a> `body`? | [`AtprotoOauthStartInput`](AtprotoOauthStartInput.md) | [packages/sdk/dist/index.d.mts:3569](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L3569) |
-| <a id="path"></a> `path` | `object` | [packages/sdk/dist/index.d.mts:3570](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L3570) |
-| `path.siteKey` | `string` | [packages/sdk/dist/index.d.mts:3571](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L3571) |
+| <a id="body"></a> `body`? | [`AtprotoOauthStartInput`](AtprotoOauthStartInput.md) | [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:4134](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L4134) |
+| <a id="path"></a> `path` | `object` | [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:4135](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L4135) |
+| `path.siteKey` | `string` | [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:4136](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L4136) |

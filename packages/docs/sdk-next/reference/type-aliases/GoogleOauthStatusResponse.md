@@ -8,13 +8,13 @@
 type GoogleOauthStatusResponse = object;
 ```
 
-Defined in: [packages/sdk/dist/index.d.mts:492](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L492)
+Defined in: [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:612](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L612)
 
 ## Type declaration
 
 | Name | Type | Defined in |
 | ------ | ------ | ------ |
-| <a id="channelid"></a> `channelId` | `string` \| `null` | [packages/sdk/dist/index.d.mts:494](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L494) |
-| <a id="channeltitle"></a> `channelTitle` | `string` \| `null` | [packages/sdk/dist/index.d.mts:495](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L495) |
-| <a id="connected"></a> `connected` | `boolean` | [packages/sdk/dist/index.d.mts:493](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L493) |
-| <a id="needsreauth"></a> `needsReauth` | `boolean` | [packages/sdk/dist/index.d.mts:496](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L496) |
+| <a id="channelid"></a> `channelId` | `string` \| `null` | [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:614](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L614) |
+| <a id="channeltitle"></a> `channelTitle` | `string` \| `null` | [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:615](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L615) |
+| <a id="connected"></a> `connected` | `boolean` | [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:613](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L613) |
+| <a id="needsreauth"></a> `needsReauth` | `boolean` | [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:616](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L616) |

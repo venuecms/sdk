@@ -8,10 +8,10 @@
 type EventProfiles = object;
 ```
 
-Defined in: [packages/sdk/dist/index.d.mts:455](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L455)
+Defined in: [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:575](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L575)
 
 ## Type declaration
 
 | Name | Type | Defined in |
 | ------ | ------ | ------ |
-| <a id="artists"></a> `artists` | `unknown`[] | [packages/sdk/dist/index.d.mts:456](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L456) |
+| <a id="artists"></a> `artists` | `unknown`[] | [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:576](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L576) |

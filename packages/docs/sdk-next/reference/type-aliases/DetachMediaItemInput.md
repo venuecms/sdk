@@ -8,12 +8,12 @@
 type DetachMediaItemInput = object;
 ```
 
-Defined in: [packages/sdk/dist/index.d.mts:286](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L286)
+Defined in: [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:302](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L302)
 
 ## Type declaration
 
 | Name | Type | Defined in |
 | ------ | ------ | ------ |
-| <a id="entityid"></a> `entityId` | `string` | [packages/sdk/dist/index.d.mts:288](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L288) |
-| <a id="entitytype"></a> `entityType` | `"event"` \| `"profile"` \| `"page"` \| `"location"` \| `"product"` | [packages/sdk/dist/index.d.mts:287](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L287) |
-| <a id="mediaitemid"></a> `mediaItemId` | `string` | [packages/sdk/dist/index.d.mts:289](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L289) |
+| <a id="entityid"></a> `entityId` | `string` | [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:304](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L304) |
+| <a id="entitytype"></a> `entityType` | `"event"` \| `"profile"` \| `"page"` \| `"location"` \| `"product"` | [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:303](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L303) |
+| <a id="mediaitemid"></a> `mediaItemId` | `string` | [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:305](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L305) |

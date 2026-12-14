@@ -8,13 +8,13 @@
 type UpdateMediaCollectionData = object;
 ```
 
-Defined in: [packages/sdk/dist/index.d.mts:2243](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L2243)
+Defined in: [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:2778](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L2778)
 
 ## Type declaration
 
 | Name | Type | Defined in |
 | ------ | ------ | ------ |
-| <a id="body"></a> `body`? | [`UpdateMediaCollectionInput`](UpdateMediaCollectionInput.md) | [packages/sdk/dist/index.d.mts:2244](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L2244) |
-| <a id="path"></a> `path` | `object` | [packages/sdk/dist/index.d.mts:2245](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L2245) |
-| `path.collectionId` | `string` | [packages/sdk/dist/index.d.mts:2246](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L2246) |
-| `path.siteKey` | `string` | [packages/sdk/dist/index.d.mts:2247](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L2247) |
+| <a id="body"></a> `body`? | [`UpdateMediaCollectionInput`](UpdateMediaCollectionInput.md) | [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:2779](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L2779) |
+| <a id="path"></a> `path` | `object` | [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:2780](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L2780) |
+| `path.collectionId` | `string` | [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:2781](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L2781) |
+| `path.siteKey` | `string` | [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:2782](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L2782) |

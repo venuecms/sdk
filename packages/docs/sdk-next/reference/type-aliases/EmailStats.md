@@ -8,14 +8,14 @@
 type EmailStats = object;
 ```
 
-Defined in: [packages/sdk/dist/index.d.mts:374](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L374)
+Defined in: [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:480](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L480)
 
 ## Type declaration
 
 | Name | Type | Defined in |
 | ------ | ------ | ------ |
-| <a id="bystatus"></a> `byStatus` | `object` | [packages/sdk/dist/index.d.mts:376](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L376) |
-| <a id="period"></a> `period` | `object` | [packages/sdk/dist/index.d.mts:379](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L379) |
-| `period.days` | `number` | [packages/sdk/dist/index.d.mts:380](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L380) |
-| `period.since` | `string` | [packages/sdk/dist/index.d.mts:381](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L381) |
-| <a id="total"></a> `total` | `number` | [packages/sdk/dist/index.d.mts:375](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L375) |
+| <a id="bystatus"></a> `byStatus` | `object` | [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:482](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L482) |
+| <a id="period"></a> `period` | `object` | [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:485](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L485) |
+| `period.days` | `number` | [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:486](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L486) |
+| `period.since` | `string` | [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:487](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L487) |
+| <a id="total"></a> `total` | `number` | [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:481](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L481) |

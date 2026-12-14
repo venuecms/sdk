@@ -8,12 +8,12 @@
 type ListParentTagsData = object;
 ```
 
-Defined in: [packages/sdk/src/client/types.gen.ts:3528](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L3528)
+Defined in: [packages/sdk/src/client/types.gen.ts:4192](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L4192)
 
 ## Type declaration
 
 | Name | Type | Defined in |
 | ------ | ------ | ------ |
-| <a id="path"></a> `path` | `object` | [packages/sdk/src/client/types.gen.ts:3529](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L3529) |
-| `path.siteKey` | `string` | [packages/sdk/src/client/types.gen.ts:3530](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L3530) |
-| `path.tagId` | `string` | [packages/sdk/src/client/types.gen.ts:3531](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L3531) |
+| <a id="path"></a> `path` | `object` | [packages/sdk/src/client/types.gen.ts:4193](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L4193) |
+| `path.siteKey` | `string` | [packages/sdk/src/client/types.gen.ts:4194](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L4194) |
+| `path.tagId` | `string` | [packages/sdk/src/client/types.gen.ts:4195](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L4195) |

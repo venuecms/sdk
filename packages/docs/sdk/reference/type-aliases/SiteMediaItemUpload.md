@@ -8,17 +8,17 @@
 type SiteMediaItemUpload = object;
 ```
 
-Defined in: [packages/sdk/src/client/types.gen.ts:1328](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L1328)
+Defined in: [packages/sdk/src/client/types.gen.ts:1574](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L1574)
 
 ## Type declaration
 
 | Name | Type | Defined in |
 | ------ | ------ | ------ |
-| <a id="contenthash"></a> `contentHash`? | `string` | [packages/sdk/src/client/types.gen.ts:1332](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L1332) |
-| <a id="filename"></a> `fileName` | `string` | [packages/sdk/src/client/types.gen.ts:1329](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L1329) |
-| <a id="ismainimage"></a> `isMainImage`? | `boolean` | [packages/sdk/src/client/types.gen.ts:1337](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L1337) |
-| <a id="metadata"></a> `metadata`? | `object` | [packages/sdk/src/client/types.gen.ts:1333](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L1333) |
-| `metadata.height` | `number` | [packages/sdk/src/client/types.gen.ts:1335](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L1335) |
-| `metadata.width` | `number` | [packages/sdk/src/client/types.gen.ts:1334](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L1334) |
-| <a id="mimetype"></a> `mimeType` | `string` | [packages/sdk/src/client/types.gen.ts:1330](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L1330) |
-| <a id="size"></a> `size` | `number` | [packages/sdk/src/client/types.gen.ts:1331](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L1331) |
+| <a id="contenthash"></a> `contentHash`? | `string` | [packages/sdk/src/client/types.gen.ts:1578](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L1578) |
+| <a id="filename"></a> `fileName` | `string` | [packages/sdk/src/client/types.gen.ts:1575](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L1575) |
+| <a id="ismainimage"></a> `isMainImage`? | `boolean` | [packages/sdk/src/client/types.gen.ts:1583](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L1583) |
+| <a id="metadata"></a> `metadata`? | `object` | [packages/sdk/src/client/types.gen.ts:1579](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L1579) |
+| `metadata.height` | `number` | [packages/sdk/src/client/types.gen.ts:1581](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L1581) |
+| `metadata.width` | `number` | [packages/sdk/src/client/types.gen.ts:1580](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L1580) |
+| <a id="mimetype"></a> `mimeType` | `string` | [packages/sdk/src/client/types.gen.ts:1576](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L1576) |
+| <a id="size"></a> `size` | `number` | [packages/sdk/src/client/types.gen.ts:1577](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L1577) |

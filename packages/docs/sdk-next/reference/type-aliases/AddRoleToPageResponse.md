@@ -8,11 +8,11 @@
 type AddRoleToPageResponse = Page & object;
 ```
 
-Defined in: [packages/sdk/dist/index.d.mts:2492](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L2492)
+Defined in: [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:3038](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L3038)
 
 ## Type declaration
 
 | Name | Type | Defined in |
 | ------ | ------ | ------ |
-| `id` | `string` | [packages/sdk/dist/index.d.mts:2493](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L2493) |
-| `siteId` | `string` | [packages/sdk/dist/index.d.mts:2494](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L2494) |
+| `id` | `string` | [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:3039](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L3039) |
+| `siteId` | `string` | [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:3040](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L3040) |

@@ -8,13 +8,13 @@
 type AddLocaleToWebsiteData = object;
 ```
 
-Defined in: [packages/sdk/dist/index.d.mts:3786](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L3786)
+Defined in: [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:4381](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L4381)
 
 ## Type declaration
 
 | Name | Type | Defined in |
 | ------ | ------ | ------ |
-| <a id="body"></a> `body`? | [`AddLocaleInput`](AddLocaleInput.md) | [packages/sdk/dist/index.d.mts:3787](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L3787) |
-| <a id="path"></a> `path` | `object` | [packages/sdk/dist/index.d.mts:3788](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L3788) |
-| `path.siteKey` | `string` | [packages/sdk/dist/index.d.mts:3789](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L3789) |
-| `path.websiteId` | `string` | [packages/sdk/dist/index.d.mts:3790](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L3790) |
+| <a id="body"></a> `body`? | [`AddLocaleInput`](AddLocaleInput.md) | [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:4382](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L4382) |
+| <a id="path"></a> `path` | `object` | [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:4383](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L4383) |
+| `path.siteKey` | `string` | [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:4384](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L4384) |
+| `path.websiteId` | `string` | [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:4385](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L4385) |

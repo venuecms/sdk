@@ -8,11 +8,11 @@
 type EventRecord = object;
 ```
 
-Defined in: [packages/sdk/dist/index.d.mts:458](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L458)
+Defined in: [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:578](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L578)
 
 ## Type declaration
 
 | Name | Type | Defined in |
 | ------ | ------ | ------ |
-| <a id="id"></a> `id` | `string` | [packages/sdk/dist/index.d.mts:459](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L459) |
-| <a id="siteid"></a> `siteId` | `string` | [packages/sdk/dist/index.d.mts:460](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L460) |
+| <a id="id"></a> `id` | `string` | [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:579](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L579) |
+| <a id="siteid"></a> `siteId` | `string` | [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:580](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L580) |

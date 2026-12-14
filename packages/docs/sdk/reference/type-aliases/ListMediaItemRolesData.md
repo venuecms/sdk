@@ -8,12 +8,12 @@
 type ListMediaItemRolesData = object;
 ```
 
-Defined in: [packages/sdk/src/client/types.gen.ts:2556](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L2556)
+Defined in: [packages/sdk/src/client/types.gen.ts:3205](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L3205)
 
 ## Type declaration
 
 | Name | Type | Defined in |
 | ------ | ------ | ------ |
-| <a id="path"></a> `path` | `object` | [packages/sdk/src/client/types.gen.ts:2557](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L2557) |
-| `path.mediaItemId` | `string` | [packages/sdk/src/client/types.gen.ts:2558](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L2558) |
-| `path.siteKey` | `string` | [packages/sdk/src/client/types.gen.ts:2559](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L2559) |
+| <a id="path"></a> `path` | `object` | [packages/sdk/src/client/types.gen.ts:3206](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L3206) |
+| `path.mediaItemId` | `string` | [packages/sdk/src/client/types.gen.ts:3207](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L3207) |
+| `path.siteKey` | `string` | [packages/sdk/src/client/types.gen.ts:3208](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L3208) |

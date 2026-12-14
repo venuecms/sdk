@@ -8,13 +8,13 @@
 type AddRoleToMediaCollectionData = object;
 ```
 
-Defined in: [packages/sdk/src/client/types.gen.ts:2782](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L2782)
+Defined in: [packages/sdk/src/client/types.gen.ts:3431](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L3431)
 
 ## Type declaration
 
 | Name | Type | Defined in |
 | ------ | ------ | ------ |
-| <a id="body"></a> `body`? | [`AddRoleToMediaCollectionInput`](AddRoleToMediaCollectionInput.md) | [packages/sdk/src/client/types.gen.ts:2783](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L2783) |
-| <a id="path"></a> `path` | `object` | [packages/sdk/src/client/types.gen.ts:2784](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L2784) |
-| `path.collectionId` | `string` | [packages/sdk/src/client/types.gen.ts:2785](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L2785) |
-| `path.siteKey` | `string` | [packages/sdk/src/client/types.gen.ts:2786](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L2786) |
+| <a id="body"></a> `body`? | [`AddRoleToMediaCollectionInput`](AddRoleToMediaCollectionInput.md) | [packages/sdk/src/client/types.gen.ts:3432](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L3432) |
+| <a id="path"></a> `path` | `object` | [packages/sdk/src/client/types.gen.ts:3433](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L3433) |
+| `path.collectionId` | `string` | [packages/sdk/src/client/types.gen.ts:3434](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L3434) |
+| `path.siteKey` | `string` | [packages/sdk/src/client/types.gen.ts:3435](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L3435) |

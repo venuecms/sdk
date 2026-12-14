@@ -8,14 +8,14 @@
 type UpdateNoteOrderOnProfileData = object;
 ```
 
-Defined in: [packages/sdk/src/client/types.gen.ts:3462](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L3462)
+Defined in: [packages/sdk/src/client/types.gen.ts:4125](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L4125)
 
 ## Type declaration
 
 | Name | Type | Defined in |
 | ------ | ------ | ------ |
-| <a id="body"></a> `body`? | [`UpdateNoteOrderInput`](UpdateNoteOrderInput.md) | [packages/sdk/src/client/types.gen.ts:3463](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L3463) |
-| <a id="path"></a> `path` | `object` | [packages/sdk/src/client/types.gen.ts:3464](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L3464) |
-| `path.noteId` | `string` | [packages/sdk/src/client/types.gen.ts:3465](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L3465) |
-| `path.profileId` | `string` | [packages/sdk/src/client/types.gen.ts:3466](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L3466) |
-| `path.siteKey` | `string` | [packages/sdk/src/client/types.gen.ts:3467](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/src/client/types.gen.ts#L3467) |
+| <a id="body"></a> `body`? | [`UpdateNoteOrderInput`](UpdateNoteOrderInput.md) | [packages/sdk/src/client/types.gen.ts:4126](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L4126) |
+| <a id="path"></a> `path` | `object` | [packages/sdk/src/client/types.gen.ts:4127](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L4127) |
+| `path.noteId` | `string` | [packages/sdk/src/client/types.gen.ts:4128](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L4128) |
+| `path.profileId` | `string` | [packages/sdk/src/client/types.gen.ts:4129](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L4129) |
+| `path.siteKey` | `string` | [packages/sdk/src/client/types.gen.ts:4130](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/src/client/types.gen.ts#L4130) |

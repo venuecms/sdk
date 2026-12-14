@@ -8,14 +8,14 @@
 type UpdateTicketOrderOnEventData = object;
 ```
 
-Defined in: [packages/sdk/dist/index.d.mts:4128](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L4128)
+Defined in: [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:4731](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L4731)
 
 ## Type declaration
 
 | Name | Type | Defined in |
 | ------ | ------ | ------ |
-| <a id="body"></a> `body`? | [`EventChildOrderInput`](EventChildOrderInput.md) | [packages/sdk/dist/index.d.mts:4129](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L4129) |
-| <a id="path"></a> `path` | `object` | [packages/sdk/dist/index.d.mts:4130](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L4130) |
-| `path.eventId` | `string` | [packages/sdk/dist/index.d.mts:4131](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L4131) |
-| `path.siteKey` | `string` | [packages/sdk/dist/index.d.mts:4132](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L4132) |
-| `path.ticketId` | `string` | [packages/sdk/dist/index.d.mts:4133](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L4133) |
+| <a id="body"></a> `body`? | [`EventChildOrderInput`](EventChildOrderInput.md) | [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:4732](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L4732) |
+| <a id="path"></a> `path` | `object` | [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:4733](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L4733) |
+| `path.eventId` | `string` | [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:4734](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L4734) |
+| `path.siteKey` | `string` | [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:4735](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L4735) |
+| `path.ticketId` | `string` | [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:4736](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L4736) |

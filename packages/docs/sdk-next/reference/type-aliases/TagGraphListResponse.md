@@ -8,10 +8,10 @@
 type TagGraphListResponse = object;
 ```
 
-Defined in: [packages/sdk/dist/index.d.mts:1198](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L1198)
+Defined in: [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:1411](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L1411)
 
 ## Type declaration
 
 | Name | Type | Defined in |
 | ------ | ------ | ------ |
-| <a id="records"></a> `records` | `object`[] | [packages/sdk/dist/index.d.mts:1199](https://github.com/venuecms/sdk/blob/cfed6bdc583cc0d277b4fe1af72727ff7219484d/packages/sdk/dist/index.d.mts#L1199) |
+| <a id="records"></a> `records` | `object`[] | [packages/sdk/dist/types.gen-BCD-sYN\_.d.mts:1412](https://github.com/venuecms/sdk/blob/9ee3e17dfe267256da65ee6abe55aab2e44d9ff5/packages/sdk/dist/types.gen-BCD-sYN_.d.mts#L1412) |

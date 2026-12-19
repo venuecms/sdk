@@ -13,6 +13,7 @@
  * listings keeps params that survive reordering.
  */
 import type { RenderNode } from "../types";
+import { isRenderNode } from "../attrs";
 
 import type { PaginatedListingNodeType } from "./pagination";
 import { isPaginatedListing } from "./pagination";
@@ -92,7 +93,8 @@ export const listingParamNames = (
   const names = new Map<RenderNode, string>();
   const occurrences = new Map<string, number>();
 
-  const walk = (node: RenderNode) => {
+  const walk = (node: unknown) => {
+    if (!isRenderNode(node)) return;
     if (isPaginatedListing(node.type)) {
       const base = listingParamBase(node.type, node.attrs ?? {});
       const seen = (occurrences.get(base) ?? 0) + 1;
@@ -101,7 +103,7 @@ export const listingParamNames = (
       names.set(node, seen === 1 ? base : `${base}_${seen}`);
     }
 
-    node.content?.forEach(walk);
+    if (Array.isArray(node.content)) node.content.forEach(walk);
   };
 
   nodes.forEach(walk);

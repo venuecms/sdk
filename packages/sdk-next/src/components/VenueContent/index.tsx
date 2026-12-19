@@ -15,6 +15,14 @@ import {
   splitContentEntries,
 } from "./listings";
 import type { NodeHandlers, RenderNode } from "./types";
+import {
+  isRenderNode,
+  readAltText,
+  readNodeAttrs,
+  readPositiveNumber,
+  readString,
+  readYoutubeId,
+} from "./attrs";
 
 type ElementClasses = {
   text?: string;
@@ -116,35 +124,39 @@ const getDefaultHandlers = (classes: ElementClasses = {}) => {
     },
     hardBreak: () => <br />,
     image: (props) => {
-      const { src, alt } = props.node.attrs ?? {};
+      const attrs = readNodeAttrs(props);
+      const src = readString(attrs.src);
+      if (!src) return <></>;
 
       const image = {
-        url: src.split(/^\/media\//).join(""),
-        metadata: {
-          altText: alt,
-        },
+        url: src.replace(/^\/media\//, ""),
+        altText: readAltText(attrs),
       };
 
       return <VenueImage className={classes.image} image={image} />;
     },
+    // An `img` node keeps its fields on the node itself, not under attrs.
     img: (props) => {
-      const { src, alt } = props.node;
+      const fields = { ...readNodeAttrs(props), ...(props.node ?? {}) };
+      const src = readString(fields.src);
+      if (!src) return <></>;
+
       const image = {
-        url: src.split(/^\/media\//).join(""),
-        metadata: {
-          altText: alt,
-        },
+        url: src.replace(/^\/media\//, ""),
+        altText: readAltText(fields),
       };
       return <VenueImage className={classes.img} image={image} />;
     },
     youtube: (props) => {
-      //@ts-ignore
-      const { src, start } = props.node.attrs;
-      const key = src.split("v=")[1];
+      const attrs = readNodeAttrs(props);
+      const src = readString(attrs.src);
+      const key = src && readYoutubeId(src);
+      if (!key) return <></>;
+      const start = readPositiveNumber(attrs.start);
 
       return (
         <iframe
-          src={`https://www.youtube.com/embed/${key}?modestbranding=1${start ? `&amp;start=${start}` : ""}`}
+          src={`https://www.youtube.com/embed/${encodeURIComponent(key)}?modestbranding=1${start ? `&start=${start}` : ""}`}
           frameBorder="0"
           allowFullScreen={true}
           width="100%"
@@ -158,20 +170,17 @@ const getDefaultHandlers = (classes: ElementClasses = {}) => {
     },
     iframe: (props) => {
       const {
-        // @ts-ignore
-        src,
-        // @ts-ignore
+        src: rawSrc,
         style,
-        // @ts-ignore
         frameborder,
-        // @ts-ignore
         allowfullscreen,
-        // @ts-ignore
         referrerpolicy,
-        // @ts-ignore
         aspectRatio,
         ...rest
-      } = props.node?.attrs ?? props; // TODO: why do we need to do this? we are getting different shapes at times and not sure why
+      } = readNodeAttrs(props);
+
+      const src = readString(rawSrc);
+      if (!src) return <></>;
 
       const styles =
         typeof style === "string"
@@ -207,17 +216,11 @@ const getDefaultHandlers = (classes: ElementClasses = {}) => {
       }
 
       // TODO: We need iframely. A hack for now to check and iron out some common quirks
-      const isVideo = (() => {
-        return !!(src.match(/youtube.com/) || src.match(/vimeo.com/));
-      })();
-
-      const isBandcamp = (() => {
-        return !!src.match(/bandcamp.com/);
-      })();
-
-      const isVimeo = (() => {
-        return !!src.match(/vimeo.com/);
-      })();
+      const isVimeo = /vimeo\.com/.test(src);
+      const isVideo = isVimeo || /youtube\.com/.test(src);
+      const isBandcamp = /bandcamp\.com/.test(src);
+      const vimeoWidth = readPositiveNumber(rest.width);
+      const vimeoHeight = readPositiveNumber(rest.height);
 
       return (
         <iframe
@@ -234,7 +237,9 @@ const getDefaultHandlers = (classes: ElementClasses = {}) => {
             ...(isVimeo && !styles?.height
               ? {
                   width: "100%",
-                  aspectRatio: (rest as any).width / (rest as any).height,
+                  ...(vimeoWidth && vimeoHeight
+                    ? { aspectRatio: vimeoWidth / vimeoHeight }
+                    : {}),
                 }
               : {}),
           }}
@@ -247,18 +252,14 @@ const getDefaultHandlers = (classes: ElementClasses = {}) => {
     },
     // Rich link-preview card for non-embeddable URLs (metadata only).
     linkCard: (props) => {
-      const {
-        // @ts-ignore
-        href,
-        // @ts-ignore
-        title,
-        // @ts-ignore
-        description,
-        // @ts-ignore
-        site,
-        // @ts-ignore
-        image,
-      } = props.node?.attrs ?? props;
+      const attrs = readNodeAttrs(props);
+      const href = readString(attrs.href);
+      const title = readString(attrs.title);
+      const description = readString(attrs.description);
+      const site = readString(attrs.site);
+      const image = readString(attrs.image);
+
+      if (!href) return <></>;
 
       return (
         <a
@@ -370,6 +371,9 @@ const ContentRender = (props: {
   classes?: ContentStyles;
 }): JSX.Element => {
   const { node, handlers: handlerOverrides = {} } = props;
+
+  if (!isRenderNode(node)) return <></>;
+
   const handlers = {
     ...getDefaultHandlers(props.classes),
     ...handlerOverrides,
@@ -377,13 +381,13 @@ const ContentRender = (props: {
 
   // recursively render child content
   const children: JSX.Element[] = [];
-  node.content &&
+  Array.isArray(node.content) &&
     node.content.forEach((child, ix) => {
       children.push(
         <ContentRender
           node={child}
           handlers={handlers}
-          key={`${child.type}- ${ix} `}
+          key={`${isRenderNode(child) ? child.type : "invalid"}- ${ix} `}
         />,
       );
     });
@@ -458,7 +462,9 @@ export const VenueContent = ({
 }) => {
   const { contentJSON } = content;
 
-  const nodes = (contentJSON?.content ?? []) as Array<RenderNode>;
+  const nodes = (
+    Array.isArray(contentJSON?.content) ? contentJSON.content : []
+  ) as Array<RenderNode>;
 
   // Which param each listing block owns is a property of the whole document —
   // two identical blocks have to be told apart — so it is worked out once here

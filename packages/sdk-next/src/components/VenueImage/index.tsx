@@ -55,7 +55,7 @@ export const VenueImage = ({
       return (
         <Image
           src={imageUrl}
-          alt={(altText as string) ?? "image"}
+          alt={typeof altText === "string" ? altText : ""}
           width={(width as number) ?? 2048}
           height={(height as number) ?? 2048}
           className={className}

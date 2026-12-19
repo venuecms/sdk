@@ -34,3 +34,20 @@ describe("ResponsiveImage placeholder / blurDataURL override", () => {
     expect(html).toContain('data-placeholder="empty"');
   });
 });
+
+describe("ResponsiveImage alt text", () => {
+  it("uses the media item's altText", async () => {
+    const html = renderToStaticMarkup(
+      await ResponsiveImage({ src: "photo.jpg", image: { altText: "Described" } }),
+    );
+
+    expect(html).toContain('alt="Described"');
+  });
+
+  it("falls back to an empty (decorative) alt, not the word 'image'", async () => {
+    const html = renderToStaticMarkup(await ResponsiveImage({ src: "photo.jpg" }));
+
+    expect(html).toContain('alt=""');
+    expect(html).not.toContain('alt="image"');
+  });
+});

@@ -55,7 +55,7 @@ export const ResponsiveImage = async ({
 
   return (
     <Image
-      alt={(altText as string) ?? "image"}
+      alt={typeof altText === "string" ? altText : ""}
       src={remoteImageProps.img.src}
       fill={true}
       placeholder={placeholder ?? "blur"}

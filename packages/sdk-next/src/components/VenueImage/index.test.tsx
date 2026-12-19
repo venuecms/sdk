@@ -47,6 +47,15 @@ describe("VenueImage", () => {
     expect(html).toContain("data:image/png;base64,CUSTOMBLUR");
   });
 
+  it("renders an empty (decorative) alt when the media item has no altText", () => {
+    const html = renderToStaticMarkup(
+      <VenueImage image={{ url: "photo.jpg", metadata: { width: 8, height: 6 } }} />,
+    );
+
+    expect(html).toContain('alt=""');
+    expect(html).not.toContain('alt="image"');
+  });
+
   it("returns nothing when no image and no aspect", () => {
     const html = renderToStaticMarkup(<VenueImage />);
 

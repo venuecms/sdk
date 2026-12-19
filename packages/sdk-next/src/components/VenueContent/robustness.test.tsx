@@ -3,13 +3,7 @@ import { describe, expect, it } from "vitest";
 
 import { VenueContent, type NodeHandlers } from "./index";
 
-/**
- * A handler that throws during a server render does not lose one node: React
- * abandons the server HTML for the whole boundary and re-renders it in the
- * browser, so everything else on the page — structured data included — goes
- * missing from what crawlers see. These tests feed the renderer the malformed
- * nodes stored content actually contains and require that it never throws.
- */
+// A handler that throws during server render drops the whole page's server HTML.
 const renderJSON = (nodes: unknown[], components?: NodeHandlers) =>
   renderToStaticMarkup(
     <VenueContent

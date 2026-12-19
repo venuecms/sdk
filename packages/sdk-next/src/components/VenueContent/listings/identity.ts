@@ -93,8 +93,6 @@ export const listingParamNames = (
   const names = new Map<RenderNode, string>();
   const occurrences = new Map<string, number>();
 
-  // Stored content may hold a null entry or a non-array `content`; those are
-  // skipped here, as the renderer skips them, rather than thrown on.
   const walk = (node: unknown) => {
     if (!isRenderNode(node)) return;
     if (isPaginatedListing(node.type)) {

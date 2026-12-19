@@ -123,9 +123,6 @@ const getDefaultHandlers = (classes: ElementClasses = {}) => {
       }
     },
     hardBreak: () => <br />,
-    // `altText` goes on the media item itself, which is where VenueImage reads
-    // it. It used to be put under `metadata`, which nothing reads, so every
-    // inline image was drawn with the fallback alt.
     image: (props) => {
       const attrs = readNodeAttrs(props);
       const src = readString(attrs.src);
@@ -138,7 +135,7 @@ const getDefaultHandlers = (classes: ElementClasses = {}) => {
 
       return <VenueImage className={classes.image} image={image} />;
     },
-    // An `img` node carries its fields on the node rather than under attrs.
+    // An `img` node keeps its fields on the node itself, not under attrs.
     img: (props) => {
       const fields = { ...readNodeAttrs(props), ...(props.node ?? {}) };
       const src = readString(fields.src);
@@ -172,8 +169,6 @@ const getDefaultHandlers = (classes: ElementClasses = {}) => {
       );
     },
     iframe: (props) => {
-      // Editor-JSON nodes carry the attrs under `node.attrs`; the markdown
-      // renderer calls this with the <iframe>'s HTML attributes as the props.
       const {
         src: rawSrc,
         style,
@@ -184,9 +179,6 @@ const getDefaultHandlers = (classes: ElementClasses = {}) => {
         ...rest
       } = readNodeAttrs(props);
 
-      // An embed with no src has nothing to show, and the provider checks below
-      // call string methods on it: a null src here used to throw during the
-      // server render and push the whole page to client-side rendering.
       const src = readString(rawSrc);
       if (!src) return <></>;
 
@@ -267,7 +259,6 @@ const getDefaultHandlers = (classes: ElementClasses = {}) => {
       const site = readString(attrs.site);
       const image = readString(attrs.image);
 
-      // A card is a link; without somewhere to go it is not worth drawing.
       if (!href) return <></>;
 
       return (
@@ -381,8 +372,6 @@ const ContentRender = (props: {
 }): JSX.Element => {
   const { node, handlers: handlerOverrides = {} } = props;
 
-  // Stored content is not guaranteed well-formed: a null entry or a node with
-  // no type is skipped rather than allowed to throw mid server render.
   if (!isRenderNode(node)) return <></>;
 
   const handlers = {

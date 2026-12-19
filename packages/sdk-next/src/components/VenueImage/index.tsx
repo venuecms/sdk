@@ -55,8 +55,6 @@ export const VenueImage = ({
       return (
         <Image
           src={imageUrl}
-          // No authored alt means decorative (`""`), never the word "image",
-          // which screen readers would announce for every picture.
           alt={typeof altText === "string" ? altText : ""}
           width={(width as number) ?? 2048}
           height={(height as number) ?? 2048}
